@@ -245,7 +245,11 @@ export const AboutPage: React.FC = () => {
             className="w-full h-full object-cover"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-b from-[#084C60]/40 via-[#084C60]/55 to-[#0E83A3]"
+            className="absolute inset-0 bg-black/30 pointer-events-none"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-b from-[#084C60]/45 via-[#084C60]/60 to-[#0A627A]"
             aria-hidden="true"
           />
           <div className="absolute inset-0 flex items-center justify-center px-4 text-center">
@@ -309,7 +313,11 @@ export const AboutPage: React.FC = () => {
                 className="w-full h-full object-cover"
               />
               <div
-                className="absolute inset-0 bg-gradient-to-t from-[#084C60]/90 via-[#0E83A3]/55 to-[#084C60]/25"
+                className="absolute inset-0 bg-black/30 pointer-events-none"
+                aria-hidden="true"
+              />
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-[#084C60]/92 via-[#0A627A]/55 to-[#084C60]/25"
                 aria-hidden="true"
               />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white space-y-2">

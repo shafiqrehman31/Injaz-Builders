@@ -111,10 +111,14 @@ export const HomePage: React.FC = () => {
           />
         </motion.div>
 
-        {/* Directional Translucent Dark-Teal Scrim (Slightly Darker Tone With Clear Skyline Visibility) */}
+        {/* 30% Dark Layer + Directional Dark-Teal Scrim for Crisp White Text */}
+        <div
+          className="absolute inset-0 bg-black/30 pointer-events-none"
+          aria-hidden="true"
+        />
         <motion.div
           style={{ y: gradientY }}
-          className="absolute inset-0 bg-gradient-to-r from-[#084C60]/80 via-[#0E83A3]/56 to-[#084C60]/30 lg:from-[#084C60]/78 lg:via-[#0E83A3]/46 lg:via-55% lg:to-[#084C60]/15 rtl:bg-gradient-to-l pointer-events-none will-change-transform"
+          className="absolute inset-0 bg-gradient-to-r from-[#084C60]/80 via-[#0A627A]/56 to-[#084C60]/30 lg:from-[#084C60]/78 lg:via-[#0A627A]/48 lg:via-55% lg:to-[#084C60]/20 rtl:bg-gradient-to-l pointer-events-none will-change-transform"
           aria-hidden="true"
         />
         <div
@@ -136,11 +140,11 @@ export const HomePage: React.FC = () => {
                 )}
               </p>
 
-              <h1 className="text-[clamp(2.25rem,4.2vw,3.75rem)] font-bold leading-[1.12] rtl:leading-[1.35] tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(8, 76, 96,0.45)]">
+              <h1 className="text-[clamp(2.25rem,4.2vw,3.75rem)] font-bold leading-[1.12] rtl:leading-[1.35] tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
                 {t(settings.heroTitleEn, settings.heroTitleAr)}
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-100/95 leading-relaxed max-w-2xl font-normal drop-shadow-[0_1px_6px_rgba(8, 76, 96,0.4)]">
+              <p className="text-base sm:text-lg text-slate-100 leading-relaxed max-w-2xl font-normal drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)]">
                 {t(settings.heroSubtitleEn, settings.heroSubtitleAr)}
               </p>
 
@@ -174,7 +178,7 @@ export const HomePage: React.FC = () => {
 
             {/* Right Architectural Identity Frame */}
             <div className="hidden lg:flex lg:col-span-4 justify-end">
-              <div className="w-full max-w-xs bg-white/90 backdrop-blur-md border border-white rounded-lg p-10 text-center shadow-[0_20px_50px_-12px_rgba(14, 131, 163,0.18)]">
+              <div className="w-full max-w-xs bg-white/90 backdrop-blur-md border border-white rounded-lg p-10 text-center shadow-[0_20px_50px_-12px_rgba(14,131,163,0.18)]">
                 <img
                   src="/images/logo-dark.png"
                   alt={t('Injaz Builders Official Logo', 'الشعار الرسمي لإنجاز للمقاولات')}
@@ -415,7 +419,7 @@ export const HomePage: React.FC = () => {
               >
                 <Link
                   to={`/services?division=${service.id}`}
-                  className="group relative block h-[340px] sm:h-[380px] rounded-xl overflow-hidden bg-[#0A3642] shadow-[0_10px_30px_-14px_rgba(14, 131, 163,0.28)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E83A3]"
+                  className="group relative block h-[340px] sm:h-[380px] rounded-xl overflow-hidden bg-[#0A3642] shadow-[0_10px_30px_-14px_rgba(14,131,163,0.28)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E83A3]"
                 >
                   <ResilientImage
                     src={service.image}
@@ -423,7 +427,11 @@ export const HomePage: React.FC = () => {
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div
-                    className="absolute inset-0 bg-gradient-to-t from-[#084C60]/95 via-[#0E83A3]/48 to-[#084C60]/15 transition-opacity duration-300 group-hover:from-[#084C60]/98"
+                    className="absolute inset-0 bg-black/30 pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#084C60]/95 via-[#0A627A]/50 to-[#084C60]/18 transition-opacity duration-300 group-hover:from-[#084C60]/98"
                     aria-hidden="true"
                   />
                   <div className="relative h-full p-7 sm:p-8 flex flex-col justify-between text-white">
@@ -466,7 +474,7 @@ export const HomePage: React.FC = () => {
               >
                 <Link
                   to={`/services?division=${service.id}`}
-                  className="group h-full flex flex-col bg-white rounded-xl overflow-hidden border border-slate-200/90 hover:border-[#0E83A3]/55 shadow-[0_2px_8px_-4px_rgba(14, 131, 163,0.06)] hover:shadow-[0_18px_36px_-18px_rgba(14, 131, 163,0.22)] hover:-translate-y-0.5 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-[#0E83A3]"
+                  className="group h-full flex flex-col bg-white rounded-xl overflow-hidden border border-slate-200/90 hover:border-[#0E83A3]/55 shadow-[0_2px_8px_-4px_rgba(14,131,163,0.06)] hover:shadow-[0_18px_36px_-18px_rgba(14,131,163,0.22)] hover:-translate-y-0.5 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-[#0E83A3]"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0E83A3]">
                     <ResilientImage
@@ -475,7 +483,11 @@ export const HomePage: React.FC = () => {
                       className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     />
                     <div
-                      className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#084C60]/55 to-transparent pointer-events-none"
+                      className="absolute inset-0 bg-black/30 pointer-events-none"
+                      aria-hidden="true"
+                    />
+                    <div
+                      className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#084C60]/75 to-transparent pointer-events-none"
                       aria-hidden="true"
                     />
                     <span className="absolute bottom-3 start-4 text-xs font-semibold text-white/95 tabular-nums tracking-wide drop-shadow-sm">
@@ -650,7 +662,11 @@ export const HomePage: React.FC = () => {
                     className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div
-                    className="absolute inset-0 bg-gradient-to-t from-[#084C60]/90 via-[#084C60]/20 to-transparent pointer-events-none"
+                    className="absolute inset-0 bg-black/30 pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#084C60]/90 via-[#084C60]/30 to-transparent pointer-events-none"
                     aria-hidden="true"
                   />
                   <span
@@ -718,7 +734,7 @@ export const HomePage: React.FC = () => {
                 key={project.id}
                 type="button"
                 onClick={() => setSelectedProject(project)}
-                className="group text-start bg-[#F2F9FB] hover:bg-white border border-slate-200 hover:border-[#0E83A3]/55 rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_34px_-18px_rgba(14, 131, 163,0.2)] flex flex-col cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0E83A3]"
+                className="group text-start bg-[#F2F9FB] hover:bg-white border border-slate-200 hover:border-[#0E83A3]/55 rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_34px_-18px_rgba(14,131,163,0.2)] flex flex-col cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0E83A3]"
               >
                 <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100">
                   <ResilientImage

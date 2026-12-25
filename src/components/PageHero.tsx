@@ -55,13 +55,17 @@ export const PageHero: React.FC<PageHeroProps> = ({
         />
       </motion.div>
 
-      {/* Directional Translucent Dark-Teal Contrast Scrim (Shows Background Photo Clearly While Preserving Legibility) */}
+      {/* 30% Dark Layer + Directional Contrast Scrim for Crisp White Text */}
       <div
-        className="absolute inset-0 bg-gradient-to-r from-[#084C60]/80 via-[#0E83A3]/54 to-[#084C60]/28 lg:from-[#084C60]/78 lg:via-[#0E83A3]/48 lg:via-55% lg:to-[#084C60]/20 rtl:bg-gradient-to-l pointer-events-none"
+        className="absolute inset-0 bg-black/30 pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 bg-gradient-to-t from-[#084C60]/40 via-transparent to-transparent pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-r from-[#084C60]/80 via-[#0A627A]/55 to-[#084C60]/30 lg:from-[#084C60]/78 lg:via-[#0A627A]/48 lg:via-55% lg:to-[#084C60]/22 rtl:bg-gradient-to-l pointer-events-none"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute inset-0 bg-gradient-to-t from-[#084C60]/45 via-transparent to-transparent pointer-events-none"
         aria-hidden="true"
       />
       <div
@@ -78,10 +82,10 @@ export const PageHero: React.FC<PageHeroProps> = ({
           <span className="text-white/95">{breadcrumb}</span>
         </div>
 
-        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(8, 76, 96,0.45)]">
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
           {title}
         </h1>
-        <p className="mt-4 text-base sm:text-lg text-slate-100/95 max-w-2xl leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(8, 76, 96,0.35)]">
+        <p className="mt-4 text-base sm:text-lg text-slate-100 max-w-2xl leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)]">
           {subtitle}
         </p>
       </div>

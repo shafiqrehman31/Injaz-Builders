@@ -44,7 +44,7 @@ export const Navbar: React.FC = () => {
   ].filter((s) => Boolean(s.href));
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white shadow-[0_1px_0_0_rgba(14, 131, 163,0.08)]">
+    <header className="sticky top-0 z-50 w-full bg-white shadow-[0_1px_0_0_rgba(14,131,163,0.08)]">
       {/* Top Bar: Language Switcher & Social Media Icons */}
       <div className="bg-[#084C60] text-white/90 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-end gap-4 text-xs">
