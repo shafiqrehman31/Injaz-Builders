@@ -31,9 +31,9 @@ export class ErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen bg-[#001020] text-white flex items-center justify-center p-6">
-          <div className="max-w-md w-full bg-[#001830] border border-white/15 rounded-lg p-8 space-y-5 text-center">
-            <AlertTriangle className="w-10 h-10 text-[#88B8F0] mx-auto" aria-hidden="true" />
+        <div className="min-h-screen bg-[#084C60] text-white flex items-center justify-center p-6">
+          <div className="max-w-md w-full bg-[#0A627A] border border-white/15 rounded-lg p-8 space-y-5 text-center">
+            <AlertTriangle className="w-10 h-10 text-[#9EE0F2] mx-auto" aria-hidden="true" />
             <div className="space-y-2">
               <h1 className="text-xl font-bold">Something went wrong</h1>
               <p className="text-xs text-slate-300 leading-relaxed break-words">
@@ -46,7 +46,7 @@ export class ErrorBoundary extends React.Component<
                 this.setState({ hasError: false, message: '' });
                 window.location.href = '/';
               }}
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-[#001020] bg-[#88B8F0] hover:bg-[#A3CBF7] rounded transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-[#084C60] bg-[#9EE0F2] hover:bg-[#BCEBF8] rounded transition-colors cursor-pointer"
             >
               <RotateCcw className="w-4 h-4" aria-hidden="true" />
               <span>Reload Website</span>

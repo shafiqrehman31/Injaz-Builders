@@ -34,14 +34,14 @@ export const ClientsPage: React.FC = () => {
         image="/images/pdf_extracted/img_222_1703x1133.jpg"
       />
 
-      <section className="py-14 lg:py-20 bg-[#F6F8FC] border-b border-slate-200">
+      <section className="py-14 lg:py-20 bg-[#F2F9FB] border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
-              <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-2">
+              <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-2">
                 {t('Client Ecosystem', 'منظومة العملاء')}
               </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
                 {t(`${clients.length}+ Enterprise & Government Entities`, `أكثر من ${clients.length} جهة حكومية وصناعية كبرى`)}
               </h2>
             </div>
@@ -59,8 +59,8 @@ export const ClientsPage: React.FC = () => {
                   onClick={() => setSector(tab.key)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
                     sector === tab.key
-                      ? 'bg-white text-[#001830] shadow-sm font-semibold'
-                      : 'text-slate-600 hover:text-[#001830]'
+                      ? 'bg-white text-[#0E83A3] shadow-sm font-semibold'
+                      : 'text-slate-600 hover:text-[#0E83A3]'
                   }`}
                 >
                   {t(tab.en, tab.ar)}
@@ -73,7 +73,7 @@ export const ClientsPage: React.FC = () => {
             {filteredClients.map((client) => (
               <div
                 key={client.id}
-                className="bg-white border border-slate-200 hover:border-[#1D4E9E]/60 hover:shadow-sm rounded-lg p-5 flex flex-col items-center justify-between gap-3 h-36 transition-all"
+                className="bg-white border border-slate-200 hover:border-[#0E83A3]/60 hover:shadow-sm rounded-lg p-5 flex flex-col items-center justify-between gap-3 h-36 transition-all"
               >
                 <div className="flex-1 min-h-0 overflow-hidden flex items-center justify-center w-full">
                   <ResilientImage
@@ -97,10 +97,10 @@ export const ClientsPage: React.FC = () => {
       <section className="py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-5">
-            <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide">
+            <p className="text-xs font-semibold text-[#0E83A3] tracking-wide">
               {t('How We Partner', 'منهجية الشراكة')}
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
               {t('Client Engagement Principles', 'التزاماتنا تجاه عملائنا')}
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -125,7 +125,7 @@ export const ClientsPage: React.FC = () => {
                 },
               ].map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700">
-                  <CheckCircle2 className="w-4 h-4 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>{t(item.en, item.ar)}</span>
                 </li>
               ))}
@@ -133,7 +133,7 @@ export const ClientsPage: React.FC = () => {
             <div className="pt-3">
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors"
               >
                 <span>{t('Pre-Qualify Injaz Builders', 'اطلب ملف التأهيل المسبق')}</span>
                 <Arrow className="w-4 h-4" aria-hidden="true" />
@@ -141,14 +141,14 @@ export const ClientsPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-7 bg-[#F6F8FC] border border-slate-200 rounded-lg p-6 sm:p-8">
-            <h3 className="text-lg font-bold text-[#001830] mb-4">
+          <div className="lg:col-span-7 bg-[#F2F9FB] border border-slate-200 rounded-lg p-6 sm:p-8">
+            <h3 className="text-lg font-bold text-[#0E83A3] mb-4">
               {t('Direct EPC Subcontracting Partners', 'شركاء المقاولات الرئيسيون')}
             </h3>
             <div className="divide-y divide-slate-200">
               {EPC_CONTRACTORS.map((item, idx) => (
                 <div key={idx} className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <span className="text-sm font-semibold text-[#001830]">
+                  <span className="text-sm font-semibold text-[#0E83A3]">
                     {t(item.nameEn, item.nameAr)}
                   </span>
                   <span className="text-xs text-slate-600">{t(item.projectEn, item.projectAr)}</span>

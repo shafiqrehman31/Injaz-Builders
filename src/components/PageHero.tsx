@@ -32,7 +32,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
   return (
     <section
       ref={containerRef}
-      className="relative overflow-hidden bg-[#001428] text-white py-16 sm:py-20 lg:py-24 border-b border-slate-200"
+      className="relative overflow-hidden bg-[#0A3642] text-white py-16 sm:py-20 lg:py-24 border-b border-slate-200"
     >
       {/* Parallax Image Layer — Full Clarity */}
       <motion.div
@@ -57,11 +57,11 @@ export const PageHero: React.FC<PageHeroProps> = ({
 
       {/* Directional Translucent Dark-Teal Contrast Scrim (Shows Background Photo Clearly While Preserving Legibility) */}
       <div
-        className="absolute inset-0 bg-gradient-to-r from-[#001020]/80 via-[#001830]/54 to-[#001020]/28 lg:from-[#001020]/78 lg:via-[#001830]/48 lg:via-55% lg:to-[#001020]/20 rtl:bg-gradient-to-l pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-r from-[#084C60]/80 via-[#0E83A3]/54 to-[#084C60]/28 lg:from-[#084C60]/78 lg:via-[#0E83A3]/48 lg:via-55% lg:to-[#084C60]/20 rtl:bg-gradient-to-l pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 bg-gradient-to-t from-[#001020]/40 via-transparent to-transparent pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-t from-[#084C60]/40 via-transparent to-transparent pointer-events-none"
         aria-hidden="true"
       />
       <div
@@ -70,7 +70,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
       />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center gap-2 text-xs sm:text-sm text-[#99C4F5] font-semibold mb-4">
+        <div className="flex items-center gap-2 text-xs sm:text-sm text-[#D6F4FC] font-semibold mb-4">
           <Link to="/" className="hover:text-white transition-colors">
             {t('Home', 'الرئيسية')}
           </Link>
@@ -78,10 +78,10 @@ export const PageHero: React.FC<PageHeroProps> = ({
           <span className="text-white/95">{breadcrumb}</span>
         </div>
 
-        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(0,16,32,0.45)]">
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white max-w-3xl drop-shadow-[0_2px_10px_rgba(8, 76, 96,0.45)]">
           {title}
         </h1>
-        <p className="mt-4 text-base sm:text-lg text-slate-100/95 max-w-2xl leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(0,16,32,0.35)]">
+        <p className="mt-4 text-base sm:text-lg text-slate-100/95 max-w-2xl leading-relaxed font-normal drop-shadow-[0_1px_6px_rgba(8, 76, 96,0.35)]">
           {subtitle}
         </p>
       </div>

@@ -34,7 +34,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#001020]/80 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#084C60]/80 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="project-modal-title"
@@ -55,7 +55,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
             type="button"
             onClick={onClose}
             aria-label={t('Close modal', 'إغلاق النافذة')}
-            className="w-10 h-10 inline-flex items-center justify-center rounded border border-slate-200 text-slate-600 hover:text-[#001830] hover:bg-slate-50 transition-colors cursor-pointer"
+            className="w-10 h-10 inline-flex items-center justify-center rounded border border-slate-200 text-slate-600 hover:text-[#0E83A3] hover:bg-slate-50 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -64,7 +64,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
         <div className="p-6 sm:p-8 space-y-6">
           {/* Active Photo + Thumbnails */}
           <div className="space-y-3">
-            <div className="aspect-[16/9] w-full overflow-hidden rounded-md bg-[#001830]">
+            <div className="aspect-[16/9] w-full overflow-hidden rounded-md bg-[#0E83A3]">
               <ResilientImage
                 src={photos[activePhoto]}
                 alt={t(project.title.en, project.title.ar)}
@@ -81,7 +81,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
                     onClick={() => setActivePhoto(idx)}
                     className={`aspect-[4/3] overflow-hidden rounded border-2 transition-all cursor-pointer ${
                       activePhoto === idx
-                        ? 'border-[#1D4E9E] ring-2 ring-[#88B8F0]/40'
+                        ? 'border-[#0E83A3] ring-2 ring-[#9EE0F2]/40'
                         : 'border-transparent opacity-70 hover:opacity-100'
                     }`}
                   >
@@ -98,17 +98,17 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
 
           {/* Project Details */}
           <div className="space-y-4">
-            <h2 id="project-modal-title" className="text-2xl sm:text-3xl font-bold text-[#001830]">
+            <h2 id="project-modal-title" className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
               {t(project.title.en, project.title.ar)}
             </h2>
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 pb-4 border-b border-slate-100">
               <span className="inline-flex items-center gap-2">
-                <Building2 className="w-4 h-4 text-[#1D4E9E]" aria-hidden="true" />
+                <Building2 className="w-4 h-4 text-[#0E83A3]" aria-hidden="true" />
                 <span>{t(project.client.en, project.client.ar)}</span>
               </span>
               <span className="inline-flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-[#1D4E9E]" aria-hidden="true" />
+                <MapPin className="w-4 h-4 text-[#0E83A3]" aria-hidden="true" />
                 <span>{t(project.location.en, project.location.ar)}</span>
               </span>
             </div>
@@ -118,13 +118,13 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
             </p>
 
             <div>
-              <h3 className="text-sm font-semibold text-[#001830] mb-3">
+              <h3 className="text-sm font-semibold text-[#0E83A3] mb-3">
                 {t('Executed Scope & Deliverables', 'نطاق العمل والتنفيذ')}
               </h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {t(project.scope.en, project.scope.ar).map((item, i) => (
                   <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                    <CheckCircle2 className="w-4 h-4 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -139,7 +139,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
             <Link
               to="/contact"
               onClick={onClose}
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors"
             >
               <span>{t('Request Tender Proposal', 'طلب عرض فني ومالي')}</span>
               <Arrow className="w-4 h-4" aria-hidden="true" />

@@ -366,9 +366,9 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
   // --- SECURITY GATE VIEW (Rendered BEFORE Login / Verification) ---
   if (authLoading) {
     return (
-      <div className="min-h-screen bg-[#001020] text-white flex items-center justify-center p-6">
+      <div className="min-h-screen bg-[#084C60] text-white flex items-center justify-center p-6">
         <div className="text-center space-y-3">
-          <ShieldCheck className="w-10 h-10 text-[#88B8F0] mx-auto animate-pulse" />
+          <ShieldCheck className="w-10 h-10 text-[#9EE0F2] mx-auto animate-pulse" />
           <p className="text-sm text-slate-300">Verifying Administrator Security Session...</p>
         </div>
       </div>
@@ -377,15 +377,15 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
 
   if (!user || !isAuthorizedAdmin) {
     return (
-      <div className="min-h-screen bg-[#001020] text-white flex items-center justify-center p-4 bg-architectural-grid">
-        <div className="w-full max-w-md bg-[#001830] border border-white/15 rounded-lg p-8 shadow-2xl space-y-6">
+      <div className="min-h-screen bg-[#084C60] text-white flex items-center justify-center p-4 bg-architectural-grid">
+        <div className="w-full max-w-md bg-[#0A627A] border border-white/15 rounded-lg p-8 shadow-2xl space-y-6">
           <div className="flex items-center justify-between">
             <img
               src="/images/logo-white.png"
               alt="Injaz Builders"
               className="h-14 w-auto object-contain"
             />
-            <span className="text-xs font-semibold text-[#88B8F0] border border-[#88B8F0]/30 px-2.5 py-1 rounded">
+            <span className="text-xs font-semibold text-[#9EE0F2] border border-[#9EE0F2]/30 px-2.5 py-1 rounded">
               #admin Portal
             </span>
           </div>
@@ -407,7 +407,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
             <button
               type="button"
               onClick={handleGoogleSignIn}
-              className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 text-sm font-semibold text-[#001020] bg-[#88B8F0] hover:bg-[#A3CBF7] rounded transition-colors cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 text-sm font-semibold text-[#084C60] bg-[#9EE0F2] hover:bg-[#BCEBF8] rounded transition-colors cursor-pointer"
             >
               <ShieldCheck className="w-4 h-4" />
               <span>Sign In with Google (Admin)</span>
@@ -432,7 +432,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
             <button
               type="button"
               onClick={onExitAdmin}
-              className="inline-flex items-center gap-1.5 text-[#88B8F0] hover:text-white cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-[#9EE0F2] hover:text-white cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Return to Public Website</span>
@@ -459,15 +459,15 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
   ];
 
   return (
-    <div className="min-h-screen bg-[#F1F5F9] text-[#001428]">
+    <div className="min-h-screen bg-[#F1F5F9] text-[#0A3642]">
       {/* Admin Top Header */}
-      <header className="bg-[#001020] text-white border-b border-white/10 sticky top-0 z-40">
+      <header className="bg-[#084C60] text-white border-b border-white/10 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <img src="/images/logo-mark-white.png" alt="Injaz" className="h-8 w-auto" />
             <div>
               <h1 className="text-sm sm:text-base font-bold text-white">Injaz Builders CMS (#admin)</h1>
-              <p className="text-[11px] text-[#88B8F0] truncate max-w-[220px] sm:max-w-none">
+              <p className="text-[11px] text-[#9EE0F2] truncate max-w-[220px] sm:max-w-none">
                 {user.email}
               </p>
             </div>
@@ -475,7 +475,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
 
           <div className="flex items-center gap-2.5">
             {toast && (
-              <span className="hidden md:inline-block text-xs font-medium bg-[#88B8F0] text-[#001020] px-3 py-1 rounded">
+              <span className="hidden md:inline-block text-xs font-medium bg-[#9EE0F2] text-[#084C60] px-3 py-1 rounded">
                 {toast}
               </span>
             )}
@@ -514,7 +514,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
       </header>
 
       {toast && (
-        <div className="md:hidden bg-[#88B8F0] text-[#001020] text-xs font-semibold text-center py-2 px-4">
+        <div className="md:hidden bg-[#9EE0F2] text-[#084C60] text-xs font-semibold text-center py-2 px-4">
           {toast}
         </div>
       )}
@@ -532,8 +532,8 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                 onClick={() => setActiveTab(tab.id)}
                 className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-md transition-colors cursor-pointer ${
                   active
-                    ? 'bg-[#001830] text-white font-semibold'
-                    : 'text-slate-600 hover:bg-slate-100 hover:text-[#001830]'
+                    ? 'bg-[#0E83A3] text-white font-semibold'
+                    : 'text-slate-600 hover:bg-slate-100 hover:text-[#0E83A3]'
                 }`}
               >
                 <Icon className="w-3.5 h-3.5" />
@@ -547,7 +547,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
         {activeTab === 'inbox' && (
           <div className="space-y-8">
             <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-4">
-              <h2 className="text-lg font-bold text-[#001830]">
+              <h2 className="text-lg font-bold text-[#0E83A3]">
                 Contact & RFP Inquiries ({inquiries.length})
               </h2>
               {inquiries.length === 0 ? (
@@ -558,7 +558,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                     <div key={inq.id} className="py-4 flex flex-col md:flex-row md:items-start justify-between gap-4">
                       <div className="space-y-1">
                         <div className="flex flex-wrap items-center gap-2 text-xs">
-                          <span className="font-bold text-[#001830] text-sm">{inq.name}</span>
+                          <span className="font-bold text-[#0E83A3] text-sm">{inq.name}</span>
                           {inq.company && <span className="text-slate-500">· {inq.company}</span>}
                           <span
                             className={`px-2 py-0.5 rounded text-[11px] font-semibold ${
@@ -583,7 +583,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                         <button
                           type="button"
                           onClick={() => openReplyComposer('inquiry', inq)}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded cursor-pointer"
                         >
                           <Mail className="w-3.5 h-3.5" />
                           <span>Reply with Template</span>
@@ -611,7 +611,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
             </div>
 
             <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-4">
-              <h2 className="text-lg font-bold text-[#001830]">
+              <h2 className="text-lg font-bold text-[#0E83A3]">
                 Career Applications ({applications.length})
               </h2>
               {applications.length === 0 ? (
@@ -622,8 +622,8 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                     <div key={app.id} className="py-4 flex flex-col md:flex-row md:items-start justify-between gap-4">
                       <div className="space-y-1">
                         <div className="flex flex-wrap items-center gap-2 text-xs">
-                          <span className="font-bold text-[#001830] text-sm">{app.fullName}</span>
-                          <span className="text-[#1D4E9E] font-medium">· {app.role}</span>
+                          <span className="font-bold text-[#0E83A3] text-sm">{app.fullName}</span>
+                          <span className="text-[#0E83A3] font-medium">· {app.role}</span>
                           <span
                             className={`px-2 py-0.5 rounded text-[11px] font-semibold ${
                               app.status === 'replied'
@@ -643,7 +643,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                         <button
                           type="button"
                           onClick={() => openReplyComposer('application', app)}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded cursor-pointer"
                         >
                           <Mail className="w-3.5 h-3.5" />
                           <span>Reply with Template</span>
@@ -721,7 +721,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
       {/* Email Reply Composer Modal */}
       {replyTarget && (
         <div
-          className="fixed inset-0 z-50 bg-[#001020]/80 backdrop-blur-sm flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-[#084C60]/80 backdrop-blur-sm flex items-center justify-center p-4"
           onClick={() => setReplyTarget(null)}
         >
           <div
@@ -730,13 +730,13 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
           >
             <div className="flex items-center justify-between border-b border-slate-200 pb-3">
               <div>
-                <h3 className="text-lg font-bold text-[#001830]">Reply Using Email Template</h3>
+                <h3 className="text-lg font-bold text-[#0E83A3]">Reply Using Email Template</h3>
                 <p className="text-xs text-slate-500">To: {replyTarget.item.email}</p>
               </div>
               <button
                 type="button"
                 onClick={() => setReplyTarget(null)}
-                className="text-xs text-slate-500 hover:text-[#001830] px-2 py-1 border border-slate-200 rounded cursor-pointer"
+                className="text-xs text-slate-500 hover:text-[#0E83A3] px-2 py-1 border border-slate-200 rounded cursor-pointer"
               >
                 Close
               </button>
@@ -744,7 +744,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label className="block text-xs font-semibold text-[#001830] mb-1">Template</label>
+                <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Template</label>
                 <select
                   value={selectedTplId}
                   onChange={(e) => applyTemplateToReply(e.target.value, replyLang, replyTarget)}
@@ -758,13 +758,13 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#001830] mb-1">Language</label>
+                <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Language</label>
                 <div className="flex gap-2">
                   <button
                     type="button"
                     onClick={() => applyTemplateToReply(selectedTplId, 'en', replyTarget)}
                     className={`flex-1 py-2 text-xs font-semibold rounded border cursor-pointer ${
-                      replyLang === 'en' ? 'bg-[#001830] text-white border-[#001830]' : 'bg-white border-slate-300'
+                      replyLang === 'en' ? 'bg-[#0E83A3] text-white border-[#0E83A3]' : 'bg-white border-slate-300'
                     }`}
                   >
                     English
@@ -773,7 +773,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                     type="button"
                     onClick={() => applyTemplateToReply(selectedTplId, 'ar', replyTarget)}
                     className={`flex-1 py-2 text-xs font-semibold rounded border cursor-pointer ${
-                      replyLang === 'ar' ? 'bg-[#001830] text-white border-[#001830]' : 'bg-white border-slate-300'
+                      replyLang === 'ar' ? 'bg-[#0E83A3] text-white border-[#0E83A3]' : 'bg-white border-slate-300'
                     }`}
                   >
                     العربية
@@ -783,7 +783,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-[#001830] mb-1">Subject</label>
+              <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Subject</label>
               <input
                 type="text"
                 value={replySubject}
@@ -794,7 +794,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-[#001830] mb-1">Email Body</label>
+              <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Email Body</label>
               <textarea
                 rows={10}
                 value={replyBody}
@@ -822,7 +822,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                 <a
                   href={`mailto:${replyTarget.item.email}?subject=${encodeURIComponent(replySubject)}&body=${encodeURIComponent(replyBody)}`}
                   onClick={() => markReplied(`Sent via mailto (${selectedTplId})`)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#1D4E9E] hover:bg-[#145B8B] rounded"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#145B8B] rounded"
                 >
                   <Send className="w-3.5 h-3.5" />
                   <span>Open Email App & Mark Replied</span>
@@ -830,7 +830,7 @@ export const AdminPortal: React.FC<{ onExitAdmin: () => void }> = ({ onExitAdmin
                 <button
                   type="button"
                   onClick={() => markReplied(`Marked replied (${selectedTplId})`)}
-                  className="px-4 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded cursor-pointer"
+                  className="px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded cursor-pointer"
                 >
                   Mark Replied
                 </button>
@@ -882,7 +882,7 @@ const EmailTemplatesManager: React.FC<{
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-4">
-        <h2 className="text-lg font-bold text-[#001830]">
+        <h2 className="text-lg font-bold text-[#0E83A3]">
           {editing.id ? 'Edit Email Template' : 'Add Email Template'}
         </h2>
         <p className="text-xs text-slate-500">
@@ -935,7 +935,7 @@ const EmailTemplatesManager: React.FC<{
           className="w-full px-3 py-2 text-sm border border-slate-300 rounded"
         />
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Template</span>
           </button>
@@ -952,12 +952,12 @@ const EmailTemplatesManager: React.FC<{
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Saved Email Templates ({templates.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Saved Email Templates ({templates.length})</h2>
         <div className="divide-y divide-slate-200">
           {templates.map((tpl) => (
             <div key={tpl.id} className="py-3.5 flex items-start justify-between gap-4">
               <div>
-                <p className="font-semibold text-sm text-[#001830]">{tpl.name} <span className="text-xs text-[#1D4E9E]">({tpl.category})</span></p>
+                <p className="font-semibold text-sm text-[#0E83A3]">{tpl.name} <span className="text-xs text-[#0E83A3]">({tpl.category})</span></p>
                 <p className="text-xs text-slate-600 mt-0.5">{tpl.subjectEn}</p>
               </div>
               <div className="flex gap-1.5 shrink-0">
@@ -1031,7 +1031,7 @@ const MenuManager: React.FC<{ navItems: any[]; notify: (m: string) => void }> = 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">
+        <h2 className="text-lg font-bold text-[#0E83A3]">
           {form.id ? 'Edit Menu Item & Page Content' : 'Add New Menu Item / Page'}
         </h2>
         <div className="grid grid-cols-2 gap-3">
@@ -1051,7 +1051,7 @@ const MenuManager: React.FC<{ navItems: any[]; notify: (m: string) => void }> = 
           <span>Visible in Header Navigation</span>
         </label>
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Menu Item</span>
           </button>
@@ -1064,12 +1064,12 @@ const MenuManager: React.FC<{ navItems: any[]; notify: (m: string) => void }> = 
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Navigation Menu Items ({navItems.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Navigation Menu Items ({navItems.length})</h2>
         <div className="divide-y divide-slate-200">
           {navItems.map((item) => (
             <div key={item.id} className="py-3 flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm font-semibold text-[#001830]">
+                <p className="text-sm font-semibold text-[#0E83A3]">
                   #{item.order} · {item.en} / {item.ar}{' '}
                   {!item.visible && <span className="text-xs text-amber-700">(Hidden)</span>}
                 </p>
@@ -1153,7 +1153,7 @@ const GalleryManager: React.FC<{ gallery: any[]; notify: (m: string) => void }> 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">
+        <h2 className="text-lg font-bold text-[#0E83A3]">
           {form.id ? 'Edit Gallery Item' : 'Add New Project to Gallery'}
         </h2>
         <input required placeholder="Title (English)" value={form.titleEn} onChange={(e) => setForm({ ...form, titleEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
@@ -1180,7 +1180,7 @@ const GalleryManager: React.FC<{ gallery: any[]; notify: (m: string) => void }> 
         <textarea rows={2} placeholder="Caption (English)" value={form.captionEn} onChange={(e) => setForm({ ...form, captionEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <textarea rows={2} dir="rtl" placeholder="الوصف (بالعربية)" value={form.captionAr} onChange={(e) => setForm({ ...form, captionAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Plus className="w-3.5 h-3.5" />
             <span>{form.id ? 'Update Gallery Item' : 'Add to Gallery'}</span>
           </button>
@@ -1193,14 +1193,14 @@ const GalleryManager: React.FC<{ gallery: any[]; notify: (m: string) => void }> 
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Gallery Items ({gallery.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Gallery Items ({gallery.length})</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[600px] overflow-y-auto">
           {gallery.map((item) => (
             <div key={item.id} className="border border-slate-200 rounded p-3 flex gap-3 items-center">
               <img src={resolveMediaUrl(item.src)} alt={item.title.en} className="w-16 h-14 object-cover rounded shrink-0 bg-slate-100" />
               <div className="min-w-0 flex-1">
-                <p className="text-xs font-bold text-[#001830] truncate">{item.title.en}</p>
-                <p className="text-[11px] text-[#1D4E9E]">{item.category}</p>
+                <p className="text-xs font-bold text-[#0E83A3] truncate">{item.title.en}</p>
+                <p className="text-[11px] text-[#0E83A3]">{item.category}</p>
               </div>
               <div className="flex flex-col gap-1">
                 <button
@@ -1290,7 +1290,7 @@ const CareerManager: React.FC<{ careers: any[]; notify: (m: string) => void }> =
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">
+        <h2 className="text-lg font-bold text-[#0E83A3]">
           {form.id ? 'Edit Career Opportunity' : 'Add New Career Opportunity'}
         </h2>
         <input required placeholder="Job Title (English)" value={form.titleEn} onChange={(e) => setForm({ ...form, titleEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
@@ -1314,7 +1314,7 @@ const CareerManager: React.FC<{ careers: any[]; notify: (m: string) => void }> =
           <span>Position Open for Applications</span>
         </label>
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Plus className="w-3.5 h-3.5" />
             <span>{form.id ? 'Update Role' : 'Publish Opportunity'}</span>
           </button>
@@ -1327,12 +1327,12 @@ const CareerManager: React.FC<{ careers: any[]; notify: (m: string) => void }> =
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Career Openings ({careers.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Career Openings ({careers.length})</h2>
         <div className="divide-y divide-slate-200">
           {careers.map((job) => (
             <div key={job.id} className="py-3.5 flex items-start justify-between gap-4">
               <div>
-                <p className="text-sm font-bold text-[#001830]">
+                <p className="text-sm font-bold text-[#0E83A3]">
                   {job.title.en} {!job.isOpen && <span className="text-xs text-red-600">(Closed)</span>}
                 </p>
                 <p className="text-xs text-slate-500">{job.department.en} · {job.location.en}</p>
@@ -1445,7 +1445,7 @@ const ProjectsManager: React.FC<{ projects: any[]; notify: (m: string) => void }
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">{form.id ? 'Edit Project' : 'Add New Project'}</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">{form.id ? 'Edit Project' : 'Add New Project'}</h2>
         <input required placeholder="Project Title (EN)" value={form.titleEn} onChange={(e) => setForm({ ...form, titleEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <input required dir="rtl" placeholder="اسم المشروع (AR)" value={form.titleAr} onChange={(e) => setForm({ ...form, titleAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <div className="grid grid-cols-2 gap-3">
@@ -1467,7 +1467,7 @@ const ProjectsManager: React.FC<{ projects: any[]; notify: (m: string) => void }
         <textarea required rows={3} dir="rtl" placeholder="ملخص المشروع (AR)" value={form.summaryAr} onChange={(e) => setForm({ ...form, summaryAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <textarea rows={2} placeholder="Scope Deliverables (EN, 1 per line)" value={form.scopeTextEn} onChange={(e) => setForm({ ...form, scopeTextEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Project</span>
           </button>
@@ -1480,14 +1480,14 @@ const ProjectsManager: React.FC<{ projects: any[]; notify: (m: string) => void }
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Projects ({projects.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Projects ({projects.length})</h2>
         <div className="divide-y divide-slate-200">
           {projects.map((p) => (
             <div key={p.id} className="py-3 flex items-center justify-between gap-4">
               <div className="flex items-center gap-3 min-w-0">
                 <img src={resolveMediaUrl(p.image)} alt={p.title.en} className="w-14 h-12 object-cover rounded shrink-0" />
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-[#001830] truncate">{p.title.en}</p>
+                  <p className="text-sm font-bold text-[#0E83A3] truncate">{p.title.en}</p>
                   <p className="text-xs text-slate-500 truncate">{p.client.en}</p>
                 </div>
               </div>
@@ -1583,7 +1583,7 @@ const ServicesManager: React.FC<{ services: any[]; notify: (m: string) => void }
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">{form.id ? 'Edit Service Division' : 'Add Service Division'}</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">{form.id ? 'Edit Service Division' : 'Add Service Division'}</h2>
         <div className="grid grid-cols-3 gap-3">
           <input required placeholder="No. (01)" value={form.number} onChange={(e) => setForm({ ...form, number: e.target.value })} className="px-3 py-2 text-sm border border-slate-300 rounded" />
           <input required placeholder="Title (EN)" value={form.titleEn} onChange={(e) => setForm({ ...form, titleEn: e.target.value })} className="col-span-2 px-3 py-2 text-sm border border-slate-300 rounded" />
@@ -1594,7 +1594,7 @@ const ServicesManager: React.FC<{ services: any[]; notify: (m: string) => void }
         <textarea rows={3} placeholder="Key Highlights (EN, 1 per line)" value={form.highlightsTextEn} onChange={(e) => setForm({ ...form, highlightsTextEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <input required placeholder="Image URL" value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Service</span>
           </button>
@@ -1607,12 +1607,12 @@ const ServicesManager: React.FC<{ services: any[]; notify: (m: string) => void }
       </form>
 
       <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Service Divisions ({services.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Service Divisions ({services.length})</h2>
         <div className="divide-y divide-slate-200">
           {services.map((s) => (
             <div key={s.id} className="py-3 flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm font-bold text-[#001830]">{s.number}. {s.title.en}</p>
+                <p className="text-sm font-bold text-[#0E83A3]">{s.number}. {s.title.en}</p>
                 <p className="text-xs text-slate-500 line-clamp-1">{s.shortDesc.en}</p>
               </div>
               <div className="flex gap-1.5 shrink-0">
@@ -1716,7 +1716,7 @@ const ClientsManager: React.FC<{ clients: any[]; notify: (m: string) => void }> 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-4 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">{form.id ? 'Edit Client' : 'Add Client'}</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">{form.id ? 'Edit Client' : 'Add Client'}</h2>
         <input required placeholder="Client Name (EN)" value={form.nameEn} onChange={(e) => setForm({ ...form, nameEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <input required dir="rtl" placeholder="اسم العميل (AR)" value={form.nameAr} onChange={(e) => setForm({ ...form, nameAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <select value={form.sector} onChange={(e) => setForm({ ...form, sector: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded">
@@ -1749,7 +1749,7 @@ const ClientsManager: React.FC<{ clients: any[]; notify: (m: string) => void }> 
           </div>
         </div>
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Client</span>
           </button>
@@ -1767,12 +1767,12 @@ const ClientsManager: React.FC<{ clients: any[]; notify: (m: string) => void }> 
 
       <div className="lg:col-span-8 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-lg font-bold text-[#001830]">Clients ({clients.length})</h2>
+          <h2 className="text-lg font-bold text-[#0E83A3]">Clients ({clients.length})</h2>
           <button
             type="button"
             disabled={syncingLogos}
             onClick={handleRefreshOfficialLogos}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#001830] bg-[#EBF0F7] hover:bg-slate-200 border border-slate-300 rounded cursor-pointer disabled:opacity-60"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0E83A3] bg-[#E4F3F7] hover:bg-slate-200 border border-slate-300 rounded cursor-pointer disabled:opacity-60"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${syncingLogos ? 'animate-spin' : ''}`} />
             <span>{syncingLogos ? 'Refreshing...' : 'Refresh Official Logos'}</span>
@@ -1792,7 +1792,7 @@ const ClientsManager: React.FC<{ clients: any[]; notify: (m: string) => void }> 
                   />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-xs font-bold text-[#001830] truncate">{c.name.en}</p>
+                  <p className="text-xs font-bold text-[#0E83A3] truncate">{c.name.en}</p>
                   <p className="text-[11px] text-slate-500">{c.sector}</p>
                 </div>
               </div>
@@ -1873,7 +1873,7 @@ const LegalManager: React.FC<{ legalPages: any[]; notify: (m: string) => void }>
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <form onSubmit={handleSave} className="lg:col-span-6 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">{form.id ? 'Edit Legal Page' : 'Add Legal Page'}</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">{form.id ? 'Edit Legal Page' : 'Add Legal Page'}</h2>
         <div className="grid grid-cols-2 gap-3">
           <input required placeholder="Slug (e.g. privacy-policy)" value={form.slug} onChange={(e) => setForm({ ...form, slug: e.target.value })} className="px-3 py-2 text-sm border border-slate-300 rounded" />
           <input placeholder="Effective Date" value={form.effectiveDate} onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })} className="px-3 py-2 text-sm border border-slate-300 rounded" />
@@ -1883,7 +1883,7 @@ const LegalManager: React.FC<{ legalPages: any[]; notify: (m: string) => void }>
         <textarea required rows={5} placeholder="Policy Content (EN)" value={form.contentEn} onChange={(e) => setForm({ ...form, contentEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <textarea required rows={5} dir="rtl" placeholder="محتوى السياسة (AR)" value={form.contentAr} onChange={(e) => setForm({ ...form, contentAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         <div className="flex gap-2">
-          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer">
+          <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer">
             <Save className="w-3.5 h-3.5" />
             <span>Save Legal Page</span>
           </button>
@@ -1896,12 +1896,12 @@ const LegalManager: React.FC<{ legalPages: any[]; notify: (m: string) => void }>
       </form>
 
       <div className="lg:col-span-6 bg-white border border-slate-200 rounded-lg p-6 space-y-3">
-        <h2 className="text-lg font-bold text-[#001830]">Legal Pages ({legalPages.length})</h2>
+        <h2 className="text-lg font-bold text-[#0E83A3]">Legal Pages ({legalPages.length})</h2>
         <div className="divide-y divide-slate-200">
           {legalPages.map((lp) => (
             <div key={lp.id} className="py-3 flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm font-bold text-[#001830]">{lp.titleEn} / {lp.titleAr}</p>
+                <p className="text-sm font-bold text-[#0E83A3]">{lp.titleEn} / {lp.titleAr}</p>
                 <p className="text-xs text-slate-500">/legal/{lp.slug}</p>
               </div>
               <div className="flex gap-1.5">
@@ -1956,10 +1956,10 @@ const SettingsManager: React.FC<{ settings: SiteSettings; notify: (m: string) =>
     <form onSubmit={handleSave} className="bg-white border border-slate-200 rounded-lg p-6 sm:p-8 space-y-6">
       <div className="flex items-center justify-between border-b border-slate-200 pb-4">
         <div>
-          <h2 className="text-lg font-bold text-[#001830]">Contact Info, Social Media URLs & Hero Copy</h2>
+          <h2 className="text-lg font-bold text-[#0E83A3]">Contact Info, Social Media URLs & Hero Copy</h2>
           <p className="text-xs text-slate-500">Updates reflect immediately across the top bar, footer, contact page, and home hero.</p>
         </div>
-        <button type="submit" className="inline-flex items-center gap-1.5 px-5 py-2.5 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded cursor-pointer">
+        <button type="submit" className="inline-flex items-center gap-1.5 px-5 py-2.5 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded cursor-pointer">
           <Save className="w-4 h-4" />
           <span>Save Settings</span>
         </button>
@@ -1967,57 +1967,57 @@ const SettingsManager: React.FC<{ settings: SiteSettings; notify: (m: string) =>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Phone Number</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Phone Number</label>
           <input required value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Business Email</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Business Email</label>
           <input required type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Address (English)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Address (English)</label>
           <input required value={form.addressEn} onChange={(e) => setForm({ ...form, addressEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Address (Arabic)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Address (Arabic)</label>
           <input required dir="rtl" value={form.addressAr} onChange={(e) => setForm({ ...form, addressAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
       </div>
 
       <div className="pt-4 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">LinkedIn URL</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">LinkedIn URL</label>
           <input value={form.linkedinUrl} onChange={(e) => setForm({ ...form, linkedinUrl: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Instagram URL</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Instagram URL</label>
           <input value={form.instagramUrl} onChange={(e) => setForm({ ...form, instagramUrl: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Facebook URL</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Facebook URL</label>
           <input value={form.facebookUrl} onChange={(e) => setForm({ ...form, facebookUrl: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">X (Twitter) / Website URL</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">X (Twitter) / Website URL</label>
           <input value={form.twitterUrl} onChange={(e) => setForm({ ...form, twitterUrl: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
       </div>
 
       <div className="pt-4 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Hero Headline (English)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Hero Headline (English)</label>
           <input value={form.heroTitleEn} onChange={(e) => setForm({ ...form, heroTitleEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Hero Headline (Arabic)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Hero Headline (Arabic)</label>
           <input dir="rtl" value={form.heroTitleAr} onChange={(e) => setForm({ ...form, heroTitleAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Hero Subtitle (English)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Hero Subtitle (English)</label>
           <textarea rows={3} value={form.heroSubtitleEn} onChange={(e) => setForm({ ...form, heroSubtitleEn: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-[#001830] mb-1">Hero Subtitle (Arabic)</label>
+          <label className="block text-xs font-semibold text-[#0E83A3] mb-1">Hero Subtitle (Arabic)</label>
           <textarea rows={3} dir="rtl" value={form.heroSubtitleAr} onChange={(e) => setForm({ ...form, heroSubtitleAr: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-300 rounded" />
         </div>
       </div>

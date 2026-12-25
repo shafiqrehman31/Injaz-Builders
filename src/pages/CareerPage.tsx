@@ -97,15 +97,15 @@ export const CareerPage: React.FC = () => {
         image={MEDIA_ASSETS.heavyFleet}
       />
 
-      <section className="py-14 lg:py-20 bg-[#F6F8FC]">
+      <section className="py-14 lg:py-20 bg-[#F2F9FB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Open Positions */}
           <div className="lg:col-span-7 space-y-6">
             <div>
-              <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-2">
+              <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-2">
                 {t('Active Opportunities', 'الشواغر المتاحة')}
               </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
                 {t('Open Positions', 'الفرص الوظيفية الحالية')}
               </h2>
             </div>
@@ -118,24 +118,24 @@ export const CareerPage: React.FC = () => {
                   <div
                     key={job.id}
                     className={`bg-white border rounded-lg p-6 transition-colors ${
-                      isSelected ? 'border-[#1D4E9E]' : 'border-slate-200'
+                      isSelected ? 'border-[#0E83A3]' : 'border-slate-200'
                     }`}
                   >
                     <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
                       <div className="space-y-2">
                         <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                          <span className="font-semibold text-[#1D4E9E]">
+                          <span className="font-semibold text-[#0E83A3]">
                             {t(job.department.en, job.department.ar)}
                           </span>
                           <span aria-hidden="true">·</span>
                           <span>{t(job.type.en, job.type.ar)}</span>
                         </div>
-                        <h3 className="text-lg font-bold text-[#001830]">{roleName}</h3>
+                        <h3 className="text-lg font-bold text-[#0E83A3]">{roleName}</h3>
                         <p className="text-sm text-slate-600 leading-relaxed">
                           {t(job.requirements.en, job.requirements.ar)}
                         </p>
                         <div className="flex items-center gap-2 text-xs text-slate-500 pt-1">
-                          <MapPin className="w-3.5 h-3.5 text-[#1D4E9E]" aria-hidden="true" />
+                          <MapPin className="w-3.5 h-3.5 text-[#0E83A3]" aria-hidden="true" />
                           <span>{t(job.location.en, job.location.ar)}</span>
                         </div>
                       </div>
@@ -143,7 +143,7 @@ export const CareerPage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => handleApplyClick(roleName)}
-                        className="px-4 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors whitespace-nowrap shrink-0 self-start cursor-pointer"
+                        className="px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors whitespace-nowrap shrink-0 self-start cursor-pointer"
                       >
                         {t('Apply Now', 'تقدم الآن')}
                       </button>
@@ -160,8 +160,8 @@ export const CareerPage: React.FC = () => {
             className="lg:col-span-5 bg-white border border-slate-200 rounded-lg p-6 sm:p-8"
           >
             <div className="flex items-center gap-2.5 mb-2">
-              <Briefcase className="w-5 h-5 text-[#1D4E9E]" aria-hidden="true" />
-              <h2 className="text-xl font-bold text-[#001830]">
+              <Briefcase className="w-5 h-5 text-[#0E83A3]" aria-hidden="true" />
+              <h2 className="text-xl font-bold text-[#0E83A3]">
                 {t('Candidate Application', 'نموذج التقديم للوظيفة')}
               </h2>
             </div>
@@ -173,9 +173,9 @@ export const CareerPage: React.FC = () => {
             </p>
 
             {submitted ? (
-              <div className="bg-[#EBF0F7] border border-[#1D4E9E]/30 rounded-lg p-6 space-y-4">
-                <div className="flex items-center gap-2.5 text-[#001830]">
-                  <CheckCircle2 className="w-6 h-6 text-[#1D4E9E] shrink-0" aria-hidden="true" />
+              <div className="bg-[#E4F3F7] border border-[#0E83A3]/30 rounded-lg p-6 space-y-4">
+                <div className="flex items-center gap-2.5 text-[#0E83A3]">
+                  <CheckCircle2 className="w-6 h-6 text-[#0E83A3] shrink-0" aria-hidden="true" />
                   <h3 className="text-lg font-bold">
                     {t('Application Received', 'تم استلام طلبك بنجاح')}
                   </h3>
@@ -195,7 +195,7 @@ export const CareerPage: React.FC = () => {
                     setPhone('');
                     setSummary('');
                   }}
-                  className="px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded hover:bg-[#0A2A4D] cursor-pointer"
+                  className="px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded hover:bg-[#0A6882] cursor-pointer"
                 >
                   {t('Submit Another Application', 'تقديم طلب آخر')}
                 </button>
@@ -212,13 +212,13 @@ export const CareerPage: React.FC = () => {
                 )}
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                  <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                     {t('Target Position / Trade', 'الوظيفة أو التخصص المطلوب')}
                   </label>
                   <select
                     value={selectedRole}
                     onChange={(e) => setSelectedRole(e.target.value)}
-                    className="w-full px-3 py-2.5 text-sm bg-[#F6F8FC] border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                    className="w-full px-3 py-2.5 text-sm bg-[#F2F9FB] border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                   >
                     {openCareers.map((j) => {
                       const label = t(j.title.en, j.title.ar);
@@ -235,7 +235,7 @@ export const CareerPage: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                  <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                     {t('Full Name *', 'الاسم الكامل *')}
                   </label>
                   <input
@@ -244,13 +244,13 @@ export const CareerPage: React.FC = () => {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder={t('e.g. Tariq Al-Qahtani', 'مثال: طارق القحطاني')}
-                    className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                    className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Email Address *', 'البريد الإلكتروني *')}
                     </label>
                     <input
@@ -259,11 +259,11 @@ export const CareerPage: React.FC = () => {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="name@example.com"
-                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Mobile Number *', 'رقم الجوال *')}
                     </label>
                     <input
@@ -273,20 +273,20 @@ export const CareerPage: React.FC = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+966 5X XXX XXXX"
-                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E] tabular-nums"
+                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3] tabular-nums"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Years of Experience', 'سنوات الخبرة')}
                     </label>
                     <select
                       value={experience}
                       onChange={(e) => setExperience(e.target.value)}
-                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     >
                       <option value="1-3">{t('1–3 Years', '1–3 سنوات')}</option>
                       <option value="3-5">{t('3–5 Years', '3–5 سنوات')}</option>
@@ -295,13 +295,13 @@ export const CareerPage: React.FC = () => {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Key Certification', 'الاعتماد المهني')}
                     </label>
                     <select
                       value={certification}
                       onChange={(e) => setCertification(e.target.value)}
-                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     >
                       <option value="Aramco Approved">{t('Saudi Aramco Approved', 'معتمد أرامكو السعودية')}</option>
                       <option value="TUV Certified">{t('TUV Certified', 'معتمد TUV')}</option>
@@ -312,7 +312,7 @@ export const CareerPage: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                  <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                     {t('Experience Summary / Iqama Status', 'نبذة عن الخبرة')}
                   </label>
                   <textarea
@@ -323,14 +323,14 @@ export const CareerPage: React.FC = () => {
                       'Briefly describe your past KSA projects, certifications, and availability...',
                       'اذكر باختصار مشاريعك السابقة في المملكة، الشهادات، والجاهزية للعمل...'
                     )}
-                    className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                    className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] disabled:opacity-60 rounded transition-colors cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] disabled:opacity-60 rounded transition-colors cursor-pointer"
                 >
                   <Send className="w-4 h-4" aria-hidden="true" />
                   <span>

@@ -51,7 +51,7 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
           role="img"
           aria-label={alt || fallbackTitle || 'Client partner'}
         >
-          <span className="text-xs font-bold text-[#001830] tracking-tight line-clamp-2">
+          <span className="text-xs font-bold text-[#0E83A3] tracking-tight line-clamp-2">
             {fallbackTitle || alt || 'Partner'}
           </span>
         </div>
@@ -60,11 +60,11 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
 
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#001830] to-[#0A2A4D] text-white/80 p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#0E83A3] to-[#0A6882] text-white/80 p-6 text-center ${className}`}
         role="img"
         aria-label={alt || fallbackTitle || 'Injaz Builders visual'}
       >
-        <Building2 className="w-8 h-8 text-[#88B8F0] mb-2" aria-hidden="true" />
+        <Building2 className="w-8 h-8 text-[#9EE0F2] mb-2" aria-hidden="true" />
         <span className="text-xs font-medium tracking-wide text-white/90">
           {fallbackTitle || alt || 'Injaz Builders'}
         </span>

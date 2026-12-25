@@ -3,13 +3,13 @@
 @theme {
   --font-sans: "Roboto", "IBM Plex Sans Arabic", "Tajawal", system-ui, -apple-system, sans-serif;
   --font-arabic: "IBM Plex Sans Arabic", "Tajawal", "Roboto", system-ui, -apple-system, sans-serif;
-  --color-injaz-deep: #001830;
-  --color-injaz-dark: #001020;
-  --color-injaz-mid: #0A2A4D;
-  --color-injaz-sky: #88B8F0;
-  --color-injaz-blue: #1D4E9E;
-  --color-injaz-canvas: #F6F8FC;
-  --color-injaz-surface: #EBF0F7;
+  --color-injaz-deep: #0E83A3;
+  --color-injaz-dark: #084C60;
+  --color-injaz-mid: #0A6882;
+  --color-injaz-sky: #9EE0F2;
+  --color-injaz-blue: #0E83A3;
+  --color-injaz-canvas: #F2F9FB;
+  --color-injaz-surface: #E4F3F7;
 }
 
 @layer base {
@@ -59,15 +59,15 @@
 /* Subtle architectural drafting grid */
 .bg-architectural-grid {
   background-image:
-    linear-gradient(to right, rgba(136, 184, 240, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(136, 184, 240, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(158, 224, 242, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(158, 224, 242, 0.08) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
 .bg-architectural-grid-light {
   background-image:
-    linear-gradient(to right, rgba(0, 24, 48, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 24, 48, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(14, 131, 163, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 131, 163, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 

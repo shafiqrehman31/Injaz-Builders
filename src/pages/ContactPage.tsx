@@ -83,25 +83,25 @@ export const ContactPage: React.FC = () => {
         image="/images/pdf_extracted/img_657_1771x1181.jpg"
       />
 
-      <section className="py-14 lg:py-20 bg-[#F6F8FC]">
+      <section className="py-14 lg:py-20 bg-[#F2F9FB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Contact Information Sidebar */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white border border-slate-200 border-t-4 border-t-[#001830] rounded-lg p-8 space-y-6 shadow-sm">
+            <div className="bg-white border border-slate-200 border-t-4 border-t-[#0E83A3] rounded-lg p-8 space-y-6 shadow-sm">
               <div>
-                <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-1">
                   {t('Headquarters — Kingdom of Saudi Arabia', 'المقر الرئيسي — المملكة العربية السعودية')}
                 </p>
-                <h2 className="text-2xl font-bold text-[#001830]">
+                <h2 className="text-2xl font-bold text-[#0E83A3]">
                   {t('Direct Contact Details', 'بيانات الاتصال المباشر')}
                 </h2>
               </div>
 
               <div className="space-y-5 text-sm">
                 <div className="flex items-start gap-3.5">
-                  <MapPin className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <MapPin className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-[#001830]">{t('Office Address', 'عنوان المكتب')}</p>
+                    <p className="font-semibold text-[#0E83A3]">{t('Office Address', 'عنوان المكتب')}</p>
                     <p className="text-slate-600 mt-0.5 leading-relaxed">
                       {t(settings.addressEn, settings.addressAr)}
                     </p>
@@ -109,13 +109,13 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Phone className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Phone className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-[#001830]">{t('Phone & WhatsApp', 'الهاتف والواتساب')}</p>
+                    <p className="font-semibold text-[#0E83A3]">{t('Phone & WhatsApp', 'الهاتف والواتساب')}</p>
                     <a
                       href={`tel:${phoneClean || COMPANY_INFO.phoneRaw}`}
                       dir="ltr"
-                      className="text-[#1D4E9E] hover:text-[#001830] font-medium transition-colors tabular-nums mt-0.5 inline-block"
+                      className="text-[#0E83A3] hover:text-[#0E83A3] font-medium transition-colors tabular-nums mt-0.5 inline-block"
                     >
                       {settings.phone}
                     </a>
@@ -123,12 +123,12 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Mail className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Mail className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-[#001830]">{t('Direct Email', 'البريد الإلكتروني')}</p>
+                    <p className="font-semibold text-[#0E83A3]">{t('Direct Email', 'البريد الإلكتروني')}</p>
                     <a
                       href={`mailto:${settings.email}`}
-                      className="text-[#1D4E9E] hover:text-[#001830] font-medium transition-colors break-all mt-0.5 inline-block"
+                      className="text-[#0E83A3] hover:text-[#0E83A3] font-medium transition-colors break-all mt-0.5 inline-block"
                     >
                       {settings.email}
                     </a>
@@ -136,9 +136,9 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Clock className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Clock className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-[#001830]">{t('Business Hours', 'ساعات العمل')}</p>
+                    <p className="font-semibold text-[#0E83A3]">{t('Business Hours', 'ساعات العمل')}</p>
                     <p className="text-slate-600 mt-0.5">
                       {t('Sunday – Thursday: 8:00 AM – 5:00 PM', 'الأحد – الخميس: 8:00 صباحاً – 5:00 مساءً')}
                     </p>
@@ -151,7 +151,7 @@ export const ContactPage: React.FC = () => {
                   href="https://maps.google.com/?q=4674+Prince+Nayif+Street+Al+Jubail+35514+Saudi+Arabia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors"
                 >
                   <span>{t('Open in Google Maps', 'فتح الموقع في خرائط جوجل')}</span>
                   <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -160,7 +160,7 @@ export const ContactPage: React.FC = () => {
                   href={COMPANY_INFO.profilePdfPath}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-[#001830] bg-[#F6F8FC] border border-slate-300 hover:border-[#001830] rounded transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-[#0E83A3] bg-[#F2F9FB] border border-slate-300 hover:border-[#0E83A3] rounded transition-colors"
                 >
                   <FileDown className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('Profile PDF', 'الملف التعريفي')}</span>
@@ -169,7 +169,7 @@ export const ContactPage: React.FC = () => {
             </div>
 
             <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-2">
-              <h3 className="text-sm font-bold text-[#001830]">
+              <h3 className="text-sm font-bold text-[#0E83A3]">
                 {t('Executive Leadership & Registration', 'القيادة والسجل التجاري')}
               </h3>
               <p className="text-xs text-slate-600">
@@ -184,18 +184,18 @@ export const ContactPage: React.FC = () => {
           {/* Interactive Proposal & Inquiry Form */}
           <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 sm:p-10">
             <div className="mb-6">
-              <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-1">
+              <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-1">
                 {t('Request For Proposal (RFP)', 'طلب عرض أسعار')}
               </p>
-              <h2 className="text-2xl font-bold text-[#001830]">
+              <h2 className="text-2xl font-bold text-[#0E83A3]">
                 {t('Send Project Inquiry', 'أرسل استفسارك أو طلب التسعير')}
               </h2>
             </div>
 
             {submitted ? (
-              <div className="bg-[#EBF0F7] border border-[#1D4E9E]/30 rounded-lg p-8 space-y-4">
-                <div className="flex items-center gap-3 text-[#001830]">
-                  <CheckCircle2 className="w-7 h-7 text-[#1D4E9E] shrink-0" aria-hidden="true" />
+              <div className="bg-[#E4F3F7] border border-[#0E83A3]/30 rounded-lg p-8 space-y-4">
+                <div className="flex items-center gap-3 text-[#0E83A3]">
+                  <CheckCircle2 className="w-7 h-7 text-[#0E83A3] shrink-0" aria-hidden="true" />
                   <h3 className="text-xl font-bold">
                     {t('Inquiry Submitted Successfully', 'تم إرسال طلبك بنجاح')}
                   </h3>
@@ -218,7 +218,7 @@ export const ContactPage: React.FC = () => {
                       setLocation('');
                       setMessage('');
                     }}
-                    className="px-4 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded cursor-pointer"
+                    className="px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded cursor-pointer"
                   >
                     {t('Send Another Inquiry', 'إرسال طلب جديد')}
                   </button>
@@ -226,7 +226,7 @@ export const ContactPage: React.FC = () => {
                     href={`mailto:${settings.email}?subject=${encodeURIComponent(
                       `Project Inquiry from ${name}${company ? ` (${company})` : ''}`
                     )}`}
-                    className="px-4 py-2 text-xs font-semibold text-[#001830] border border-slate-300 rounded hover:border-[#001830]"
+                    className="px-4 py-2 text-xs font-semibold text-[#0E83A3] border border-slate-300 rounded hover:border-[#0E83A3]"
                   >
                     {t('Open in Email Client', 'فتح عبر البريد الإلكتروني')}
                   </a>
@@ -245,7 +245,7 @@ export const ContactPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Full Name *', 'الاسم الكامل *')}
                     </label>
                     <input
@@ -254,11 +254,11 @@ export const ContactPage: React.FC = () => {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder={t('Your name', 'الاسم الكامل')}
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Company / Organization', 'اسم الشركة / الجهة')}
                     </label>
                     <input
@@ -266,14 +266,14 @@ export const ContactPage: React.FC = () => {
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
                       placeholder={t('Company name', 'اسم المؤسسة أو الشركة')}
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Email Address *', 'البريد الإلكتروني *')}
                     </label>
                     <input
@@ -282,11 +282,11 @@ export const ContactPage: React.FC = () => {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="name@company.com"
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Phone Number *', 'رقم الهاتف *')}
                     </label>
                     <input
@@ -296,20 +296,20 @@ export const ContactPage: React.FC = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+966 5X XXX XXXX"
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E] tabular-nums"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3] tabular-nums"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Service Division', 'القسم المطلوب')}
                     </label>
                     <select
                       value={division}
                       onChange={(e) => setDivision(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     >
                       {services.map((s) => (
                         <option key={s.id} value={s.id}>
@@ -319,7 +319,7 @@ export const ContactPage: React.FC = () => {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                       {t('Project City / Region', 'مدينة / موقع المشروع')}
                     </label>
                     <input
@@ -327,13 +327,13 @@ export const ContactPage: React.FC = () => {
                       value={location}
                       onChange={(e) => setLocation(e.target.value)}
                       placeholder={t('e.g. Jubail, Yanbu, Dammam, Riyadh', 'مثال: الجبيل، ينبع، الدمام، الرياض')}
-                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                      className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#001830] mb-1.5">
+                  <label className="block text-xs font-semibold text-[#0E83A3] mb-1.5">
                     {t('Scope & Project Requirements *', 'تفاصيل المشروع ونطاق العمل *')}
                   </label>
                   <textarea
@@ -345,14 +345,14 @@ export const ContactPage: React.FC = () => {
                       'Share scope details, fencing type, linear meters, manpower headcount, or target timeline...',
                       'شاركنا تفاصيل نطاق العمل، نوع السياج أو الأعمال المدنية، الكميات التقديرية، والجدول الزمني...'
                     )}
-                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#1D4E9E]"
+                    className="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded focus:outline-none focus:border-[#0E83A3]"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] disabled:opacity-60 rounded transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] disabled:opacity-60 rounded transition-colors cursor-pointer"
                 >
                   <Send className="w-4 h-4" aria-hidden="true" />
                   <span>

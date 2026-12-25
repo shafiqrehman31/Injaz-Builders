@@ -69,7 +69,7 @@ export const GalleryPage: React.FC = () => {
         image="/images/pdf_extracted/img_421_840x630.jpg"
       />
 
-      <section className="py-14 lg:py-20 bg-[#F6F8FC]">
+      <section className="py-14 lg:py-20 bg-[#F2F9FB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Interactive Category Filter */}
           <div className="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
@@ -93,8 +93,8 @@ export const GalleryPage: React.FC = () => {
                   }}
                   className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
                     category === tab.key
-                      ? 'bg-white text-[#001830] shadow-sm font-semibold'
-                      : 'text-slate-600 hover:text-[#001830]'
+                      ? 'bg-white text-[#0E83A3] shadow-sm font-semibold'
+                      : 'text-slate-600 hover:text-[#0E83A3]'
                   }`}
                 >
                   {t(tab.en, tab.ar)}
@@ -114,7 +114,7 @@ export const GalleryPage: React.FC = () => {
                 key={photo.id}
                 type="button"
                 onClick={() => setLightboxIndex(index)}
-                className="group text-start bg-white border border-slate-200 hover:border-[#1D4E9E] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1D4E9E]"
+                className="group text-start bg-white border border-slate-200 hover:border-[#0E83A3] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0E83A3]"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                   <ResilientImage
@@ -123,16 +123,16 @@ export const GalleryPage: React.FC = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                    <span className="opacity-0 group-hover:opacity-100 transition-opacity w-10 h-10 rounded-full bg-white/95 text-[#001830] flex items-center justify-center shadow">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity w-10 h-10 rounded-full bg-white/95 text-[#0E83A3] flex items-center justify-center shadow">
                       <Maximize2 className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </div>
                 </div>
                 <div className="p-5 space-y-1.5">
-                  <p className="text-xs font-medium text-[#1D4E9E]">
+                  <p className="text-xs font-medium text-[#0E83A3]">
                     {t(photo.categoryLabel.en, photo.categoryLabel.ar)}
                   </p>
-                  <h2 className="text-base font-bold text-[#001830] group-hover:text-[#1D4E9E] transition-colors">
+                  <h2 className="text-base font-bold text-[#0E83A3] group-hover:text-[#0E83A3] transition-colors">
                     {t(photo.title.en, photo.title.ar)}
                   </h2>
                   <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
@@ -148,17 +148,17 @@ export const GalleryPage: React.FC = () => {
       {/* Interactive Lightbox */}
       {activePhoto && lightboxIndex !== null && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#001020]/92 backdrop-blur-sm p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#084C60]/92 backdrop-blur-sm p-4"
           role="dialog"
           aria-modal="true"
           onClick={() => setLightboxIndex(null)}
         >
           <div
-            className="relative w-full max-w-5xl bg-[#001830] border border-white/15 rounded-lg overflow-hidden shadow-2xl"
+            className="relative w-full max-w-5xl bg-[#0E83A3] border border-white/15 rounded-lg overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 text-white">
-              <div className="text-xs text-[#88B8F0] font-medium flex items-center gap-2 tabular-nums">
+              <div className="text-xs text-[#9EE0F2] font-medium flex items-center gap-2 tabular-nums">
                 <span>{t(activePhoto.categoryLabel.en, activePhoto.categoryLabel.ar)}</span>
                 <span aria-hidden="true">·</span>
                 <span>
@@ -175,7 +175,7 @@ export const GalleryPage: React.FC = () => {
               </button>
             </div>
 
-            <div className="relative bg-[#001020] flex items-center justify-center max-h-[70vh] min-h-[320px]">
+            <div className="relative bg-[#084C60] flex items-center justify-center max-h-[70vh] min-h-[320px]">
               <ResilientImage
                 src={activePhoto.src}
                 alt={t(activePhoto.title.en, activePhoto.title.ar)}
@@ -188,7 +188,7 @@ export const GalleryPage: React.FC = () => {
                   setLightboxIndex((lightboxIndex - 1 + filtered.length) % filtered.length)
                 }
                 aria-label={t('Previous photo', 'الصورة السابقة')}
-                className="absolute start-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#001020]/80 border border-white/20 text-white hover:bg-[#88B8F0] hover:text-[#001020] flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute start-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#084C60]/80 border border-white/20 text-white hover:bg-[#9EE0F2] hover:text-[#084C60] flex items-center justify-center transition-colors cursor-pointer"
               >
                 {dir === 'rtl' ? <ChevronRight className="w-5 h-5" /> : <ChevronLeft className="w-5 h-5" />}
               </button>
@@ -197,13 +197,13 @@ export const GalleryPage: React.FC = () => {
                 type="button"
                 onClick={() => setLightboxIndex((lightboxIndex + 1) % filtered.length)}
                 aria-label={t('Next photo', 'الصورة التالية')}
-                className="absolute end-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#001020]/80 border border-white/20 text-white hover:bg-[#88B8F0] hover:text-[#001020] flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute end-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#084C60]/80 border border-white/20 text-white hover:bg-[#9EE0F2] hover:text-[#084C60] flex items-center justify-center transition-colors cursor-pointer"
               >
                 {dir === 'rtl' ? <ChevronLeft className="w-5 h-5" /> : <ChevronRight className="w-5 h-5" />}
               </button>
             </div>
 
-            <div className="px-6 py-4 bg-[#001830] text-white border-t border-white/10">
+            <div className="px-6 py-4 bg-[#0A627A] text-white border-t border-white/10">
               <h3 className="text-base sm:text-lg font-bold">
                 {t(activePhoto.title.en, activePhoto.title.ar)}
               </h3>

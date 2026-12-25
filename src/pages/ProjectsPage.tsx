@@ -45,7 +45,7 @@ export const ProjectsPage: React.FC = () => {
         image={MEDIA_ASSETS.industrialComplex}
       />
 
-      <section className="py-14 lg:py-20 bg-[#F6F8FC]">
+      <section className="py-14 lg:py-20 bg-[#F2F9FB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Controls Bar */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
@@ -64,8 +64,8 @@ export const ProjectsPage: React.FC = () => {
                   onClick={() => setFilter(tab.key)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
                     filter === tab.key
-                      ? 'bg-white text-[#001830] shadow-sm font-semibold'
-                      : 'text-slate-600 hover:text-[#001830]'
+                      ? 'bg-white text-[#0E83A3] shadow-sm font-semibold'
+                      : 'text-slate-600 hover:text-[#0E83A3]'
                   }`}
                 >
                   {t(tab.en, tab.ar)}
@@ -80,14 +80,14 @@ export const ProjectsPage: React.FC = () => {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={t('Search client, city, scope...', 'ابحث عن عميل أو مدينة...')}
-                className="w-full ps-9 pe-3 py-2 text-sm bg-white border border-slate-300 rounded-md focus:outline-none focus:border-[#1D4E9E]"
+                className="w-full ps-9 pe-3 py-2 text-sm bg-white border border-slate-300 rounded-md focus:outline-none focus:border-[#0E83A3]"
               />
             </div>
           </div>
 
           {filtered.length === 0 ? (
             <div className="bg-white border border-slate-200 rounded-lg p-12 text-center space-y-3">
-              <p className="text-base font-semibold text-[#001830]">
+              <p className="text-base font-semibold text-[#0E83A3]">
                 {t('No projects matched your search criteria.', 'لم يتم العثور على مشاريع مطابقة لبحثك.')}
               </p>
               <button
@@ -96,7 +96,7 @@ export const ProjectsPage: React.FC = () => {
                   setFilter('all');
                   setQuery('');
                 }}
-                className="px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded cursor-pointer"
+                className="px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded cursor-pointer"
               >
                 {t('Reset Filters', 'إعادة ضبط البحث')}
               </button>
@@ -108,7 +108,7 @@ export const ProjectsPage: React.FC = () => {
                   key={project.id}
                   type="button"
                   onClick={() => setSelectedProject(project)}
-                  className="group text-start bg-white border border-slate-200 hover:border-[#1D4E9E] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer"
+                  className="group text-start bg-white border border-slate-200 hover:border-[#0E83A3] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer"
                 >
                   <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100">
                     <ResilientImage
@@ -120,13 +120,13 @@ export const ProjectsPage: React.FC = () => {
                   <div className="p-6 flex-1 flex flex-col justify-between w-full space-y-4">
                     <div>
                       <div className="flex items-center gap-2 text-xs text-slate-500 mb-2">
-                        <span className="font-semibold text-[#1D4E9E]">
+                        <span className="font-semibold text-[#0E83A3]">
                           {t(project.categoryLabel.en, project.categoryLabel.ar)}
                         </span>
                         <span aria-hidden="true">·</span>
                         <span>{t(project.status.en, project.status.ar)}</span>
                       </div>
-                      <h2 className="text-lg font-bold text-[#001830] group-hover:text-[#1D4E9E] transition-colors">
+                      <h2 className="text-lg font-bold text-[#0E83A3] group-hover:text-[#0E83A3] transition-colors">
                         {t(project.title.en, project.title.ar)}
                       </h2>
                       <p className="mt-2 text-sm text-slate-600 leading-relaxed">
@@ -136,11 +136,11 @@ export const ProjectsPage: React.FC = () => {
 
                     <div className="pt-3 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
                       <div className="flex items-center gap-2">
-                        <Building2 className="w-3.5 h-3.5 text-[#1D4E9E] shrink-0" aria-hidden="true" />
+                        <Building2 className="w-3.5 h-3.5 text-[#0E83A3] shrink-0" aria-hidden="true" />
                         <span className="truncate">{t(project.client.en, project.client.ar)}</span>
                       </div>
                       <div className="flex items-center gap-2">
-                        <MapPin className="w-3.5 h-3.5 text-[#1D4E9E] shrink-0" aria-hidden="true" />
+                        <MapPin className="w-3.5 h-3.5 text-[#0E83A3] shrink-0" aria-hidden="true" />
                         <span>{t(project.location.en, project.location.ar)}</span>
                       </div>
                     </div>
@@ -156,10 +156,10 @@ export const ProjectsPage: React.FC = () => {
       <section className="py-16 bg-white border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-2">
+            <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-2">
               {t('Contracting Track Record', 'سجل عقود الباطن والإنشاء')}
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
               {t('Major EPC Contractors & Executed Programs', 'أبرز المقاولين الرئيسيين والمشاريع المنفذة')}
             </h2>
           </div>
@@ -167,7 +167,7 @@ export const ProjectsPage: React.FC = () => {
           <div className="overflow-x-auto border border-slate-200 rounded-lg">
             <table className="w-full text-start border-collapse">
               <thead>
-                <tr className="bg-[#001830] text-white text-xs sm:text-sm">
+                <tr className="bg-[#0E83A3] text-white text-xs sm:text-sm">
                   <th className="py-3.5 px-5 text-start font-semibold tabular-nums">#</th>
                   <th className="py-3.5 px-5 text-start font-semibold">
                     {t('Main Contractor / Client', 'الشركة / المقاول الرئيسي')}
@@ -179,11 +179,11 @@ export const ProjectsPage: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-slate-200 text-sm">
                 {EPC_CONTRACTORS.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#F6F8FC] transition-colors">
+                  <tr key={idx} className="hover:bg-[#F2F9FB] transition-colors">
                     <td className="py-3.5 px-5 text-slate-500 font-medium tabular-nums">
                       {String(idx + 1).padStart(2, '0')}
                     </td>
-                    <td className="py-3.5 px-5 font-semibold text-[#001830]">
+                    <td className="py-3.5 px-5 font-semibold text-[#0E83A3]">
                       {t(row.nameEn, row.nameAr)}
                     </td>
                     <td className="py-3.5 px-5 text-slate-600">{t(row.projectEn, row.projectAr)}</td>

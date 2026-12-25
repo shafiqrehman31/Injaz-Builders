@@ -32,25 +32,25 @@ export const CredentialsSection: React.FC = () => {
   const [zoomDoc, setZoomDoc] = useState<ZoomModalState | null>(null);
 
   return (
-    <section id="compliance-dossier" className="py-16 lg:py-20 bg-[#F6F8FC] border-t border-slate-200">
+    <section id="compliance-dossier" className="py-16 lg:py-20 bg-[#F2F9FB] border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* PDF-Inspired Deep Teal Header Band */}
-        <div className="relative overflow-hidden bg-[#001830] text-white rounded-lg p-6 sm:p-8 lg:p-10 mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div className="relative overflow-hidden bg-[#0E83A3] text-white rounded-lg p-6 sm:p-8 lg:p-10 mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <svg
             aria-hidden="true"
             viewBox="0 0 220 120"
             className="hidden lg:block absolute end-0 bottom-0 h-full w-auto opacity-15 pointer-events-none"
           >
-            <polygon points="120,120 180,20 220,120" fill="#88B8F0" />
-            <polygon points="60,120 110,45 160,120" fill="#A3CBF7" />
-            <polygon points="160,0 220,0 190,65" fill="#88B8F0" />
+            <polygon points="120,120 180,20 220,120" fill="#9EE0F2" />
+            <polygon points="60,120 110,45 160,120" fill="#BCEBF8" />
+            <polygon points="160,0 220,0 190,65" fill="#9EE0F2" />
           </svg>
           <div className="relative z-10 space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold text-[#99C4F5] tracking-wide">
+            <p className="text-xs font-semibold text-[#D6F4FC] tracking-wide">
               {t('Our CR & Verified Compliance Dossier', 'السجل التجاري والوثائق الرسمية المعتمدة')}
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-              <span className="text-[#99C4F5]">{t('OUR CR & ', 'السجل التجاري ')}</span>
+              <span className="text-[#D6F4FC]">{t('OUR CR & ', 'السجل التجاري ')}</span>
               <span className="text-white">
                 {t('Verified Government Credentials', 'والاعتمادات الحكومية الرسمية')}
               </span>
@@ -72,7 +72,7 @@ export const CredentialsSection: React.FC = () => {
                   title: t('Ministry of Commerce CR Certificate — 7031668077 (PDF)', 'شهادة السجل التجاري — وزارة التجارة 7031668077 (PDF)'),
                 })
               }
-              className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-[#001830] bg-[#99C4F5] hover:bg-[#B0D4FA] rounded transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-[#0E83A3] bg-[#D6F4FC] hover:bg-[#CBEFF9] rounded transition-colors cursor-pointer whitespace-nowrap"
             >
               <ShieldCheck className="w-4 h-4" aria-hidden="true" />
               <span>{t('View CR Certificate (PDF)', 'عرض شهادة السجل التجاري')}</span>
@@ -94,12 +94,12 @@ export const CredentialsSection: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-6 space-y-4">
               <div className="flex items-start gap-3">
-                <ShieldCheck className="w-6 h-6 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                <ShieldCheck className="w-6 h-6 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
-                  <p className="text-xs font-semibold text-[#1D4E9E]">
+                  <p className="text-xs font-semibold text-[#0E83A3]">
                     {t('Saudi Ministry of Commerce · Active Record', 'وزارة التجارة — سجل نشط ومعتمد')}
                   </p>
-                  <h3 className="text-lg sm:text-xl font-bold text-[#001830] mt-0.5">
+                  <h3 className="text-lg sm:text-xl font-bold text-[#0E83A3] mt-0.5">
                     {t('Commercial Registration Certificate (CR)', 'شهادة السجل التجاري — وزارة التجارة')}
                   </h3>
                   <p className="text-xs text-slate-600 mt-1">
@@ -108,22 +108,22 @@ export const CredentialsSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="bg-[#F6F8FC] border border-slate-200 rounded-md p-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div className="bg-[#F2F9FB] border border-slate-200 rounded-md p-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div className="flex justify-between sm:flex-col gap-1">
                   <span className="text-slate-500">{t('Unified National Number', 'الرقم الوطني الموحد')}</span>
-                  <span className="font-bold text-[#001830] text-sm tabular-nums" dir="ltr">
+                  <span className="font-bold text-[#0E83A3] text-sm tabular-nums" dir="ltr">
                     {COMPANY_INFO.unifiedNumber}
                   </span>
                 </div>
                 <div className="flex justify-between sm:flex-col gap-1">
                   <span className="text-slate-500">{t('Issue Date', 'تاريخ الإصدار')}</span>
-                  <span className="font-bold text-[#001830] text-sm tabular-nums" dir="ltr">
+                  <span className="font-bold text-[#0E83A3] text-sm tabular-nums" dir="ltr">
                     {COMPANY_INFO.crIssueDate}
                   </span>
                 </div>
                 <div className="flex justify-between sm:flex-col gap-1">
                   <span className="text-slate-500">{t('Entity Type', 'نوع الكيان')}</span>
-                  <span className="font-semibold text-[#001830]">
+                  <span className="font-semibold text-[#0E83A3]">
                     {t(COMPANY_INFO.crEntityTypeEn, COMPANY_INFO.crEntityTypeAr)}
                   </span>
                 </div>
@@ -145,7 +145,7 @@ export const CredentialsSection: React.FC = () => {
                       title: t('Ministry of Commerce CR Certificate — 7031668077 (PDF)', 'شهادة السجل التجاري — وزارة التجارة 7031668077 (PDF)'),
                     })
                   }
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors cursor-pointer"
                 >
                   <FileText className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('Preview Official CR PDF', 'معاينة شهادة السجل التجاري')}</span>
@@ -154,7 +154,7 @@ export const CredentialsSection: React.FC = () => {
                   href={COMPANY_INFO.crCertificatePdfPath}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#001830] bg-white border border-slate-300 hover:border-[#001830] rounded transition-colors"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#0E83A3] bg-white border border-slate-300 hover:border-[#0E83A3] rounded transition-colors"
                 >
                   <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('Open / Download INJAZ 7031668077.pdf', 'فتح / تحميل PDF')}</span>
@@ -168,7 +168,7 @@ export const CredentialsSection: React.FC = () => {
                       title: t('Ministry of Commerce CR Certificate — 7031668077', 'شهادة السجل التجاري — وزارة التجارة 7031668077'),
                     })
                   }
-                  className="inline-flex items-center gap-1.5 px-3 py-2.5 text-xs font-medium text-[#1D4E9E] border border-slate-200 bg-[#F6F8FC] hover:border-[#1D4E9E] rounded transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3 py-2.5 text-xs font-medium text-[#0E83A3] border border-slate-200 bg-[#F2F9FB] hover:border-[#0E83A3] rounded transition-colors cursor-pointer"
                 >
                   <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('Zoom', 'تكبير')}</span>
@@ -186,7 +186,7 @@ export const CredentialsSection: React.FC = () => {
                     title: t('Ministry of Commerce CR Certificate — 7031668077', 'شهادة السجل التجاري — وزارة التجارة 7031668077'),
                   })
                 }
-                className="block w-full aspect-[16/11] overflow-hidden rounded-md border border-slate-200 bg-white hover:border-[#1D4E9E] transition-colors cursor-pointer"
+                className="block w-full aspect-[16/11] overflow-hidden rounded-md border border-slate-200 bg-white hover:border-[#0E83A3] transition-colors cursor-pointer"
               >
                 <ResilientImage
                   src={COMPANY_INFO.crCertificatePreviewPath}
@@ -204,9 +204,9 @@ export const CredentialsSection: React.FC = () => {
           <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-4">
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-start gap-3">
-                <ShieldCheck className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                <ShieldCheck className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#001830]">
+                  <h3 className="text-base sm:text-lg font-bold text-[#0E83A3]">
                     {t('Saudi Ministry of Commerce — Commercial QR', 'وزارة التجارة — الرمز التجاري الموحد')}
                   </h3>
                   <p className="text-xs text-slate-500 tabular-nums mt-0.5">
@@ -223,7 +223,7 @@ export const CredentialsSection: React.FC = () => {
                     title: t('Ministry of Commerce CR Verification (2031111153)', 'التحقق من السجل التجاري — وزارة التجارة'),
                   })
                 }
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#1D4E9E] border border-slate-300 bg-white rounded hover:border-[#1D4E9E] shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#0E83A3] border border-slate-300 bg-white rounded hover:border-[#0E83A3] shrink-0 cursor-pointer"
               >
                 <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{t('View', 'عرض')}</span>
@@ -242,9 +242,9 @@ export const CredentialsSection: React.FC = () => {
           <div className="bg-white border border-slate-200 rounded-lg p-6 space-y-4">
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-start gap-3">
-                <Award className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                <Award className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#001830]">
+                  <h3 className="text-base sm:text-lg font-bold text-[#0E83A3]">
                     {t('Asharqia Chamber Membership Certificate', 'شهادة اشتراك غرفة الشرقية')}
                   </h3>
                   <p className="text-xs text-slate-500 tabular-nums mt-0.5">
@@ -264,7 +264,7 @@ export const CredentialsSection: React.FC = () => {
                     title: t('Asharqia Chamber Membership Certificate (#391083)', 'شهادة اشتراك الغرفة التجارية بالمنطقة الشرقية'),
                   })
                 }
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#1D4E9E] border border-slate-300 bg-white rounded hover:border-[#1D4E9E] shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#0E83A3] border border-slate-300 bg-white rounded hover:border-[#0E83A3] shrink-0 cursor-pointer"
               >
                 <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{t('View', 'عرض')}</span>
@@ -287,9 +287,9 @@ export const CredentialsSection: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-start gap-2.5">
-                  <Receipt className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Receipt className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h3 className="text-base font-bold text-[#001830]">
+                    <h3 className="text-base font-bold text-[#0E83A3]">
                       {t('ZATCA VAT Registration Certificate', 'شهادة التسجيل في ضريبة القيمة المضافة')}
                     </h3>
                     <p className="text-xs text-slate-500 mt-0.5">
@@ -299,30 +299,30 @@ export const CredentialsSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="bg-[#F6F8FC] border border-slate-200 rounded p-4 space-y-2.5 text-xs">
+              <div className="bg-[#F2F9FB] border border-slate-200 rounded p-4 space-y-2.5 text-xs">
                 <div className="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
                   <span className="text-slate-500">{t('Taxpayer', 'اسم المكلف')}</span>
-                  <span className="font-semibold text-[#001830] text-end">مؤسسة إنجاز المتفوقين للمقاولات العامة</span>
+                  <span className="font-semibold text-[#0E83A3] text-end">مؤسسة إنجاز المتفوقين للمقاولات العامة</span>
                 </div>
                 <div className="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
                   <span className="text-slate-500">{t('VAT Registration No.', 'الرقم الضريبي')}</span>
-                  <span className="font-bold text-[#001830] tabular-nums" dir="ltr">{COMPANY_INFO.vatNumber}</span>
+                  <span className="font-bold text-[#0E83A3] tabular-nums" dir="ltr">{COMPANY_INFO.vatNumber}</span>
                 </div>
                 <div className="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
                   <span className="text-slate-500">{t('TIN', 'الرقم المميز')}</span>
-                  <span className="font-semibold text-[#001830] tabular-nums" dir="ltr">3114619958</span>
+                  <span className="font-semibold text-[#0E83A3] tabular-nums" dir="ltr">3114619958</span>
                 </div>
                 <div className="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
                   <span className="text-slate-500">{t('Certificate No.', 'رقم الشهادة')}</span>
-                  <span className="font-semibold text-[#001830] tabular-nums" dir="ltr">{COMPANY_INFO.vatCertNo}</span>
+                  <span className="font-semibold text-[#0E83A3] tabular-nums" dir="ltr">{COMPANY_INFO.vatCertNo}</span>
                 </div>
                 <div className="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
                   <span className="text-slate-500">{t('Effective Date', 'تاريخ النفاذ')}</span>
-                  <span className="font-semibold text-[#001830] tabular-nums" dir="ltr">2023/10/01</span>
+                  <span className="font-semibold text-[#0E83A3] tabular-nums" dir="ltr">2023/10/01</span>
                 </div>
                 <div className="flex justify-between gap-2">
                   <span className="text-slate-500">{t('Tax Period', 'الفترة الضريبية')}</span>
-                  <span className="font-semibold text-[#001830]">{t('Quarterly', 'ربع سنوي')}</span>
+                  <span className="font-semibold text-[#0E83A3]">{t('Quarterly', 'ربع سنوي')}</span>
                 </div>
               </div>
             </div>
@@ -337,7 +337,7 @@ export const CredentialsSection: React.FC = () => {
                     title: t('ZATCA VAT Registration Certificate (PDF)', 'شهادة التسجيل في ضريبة القيمة المضافة (PDF)'),
                   })
                 }
-                className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors cursor-pointer"
+                className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors cursor-pointer"
               >
                 <FileText className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{t('Preview VAT PDF', 'معاينة الشهادة')}</span>
@@ -346,7 +346,7 @@ export const CredentialsSection: React.FC = () => {
                 href={VAT_PDF_PATH}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#001830] bg-white border border-slate-300 hover:border-[#001830] rounded transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#0E83A3] bg-white border border-slate-300 hover:border-[#0E83A3] rounded transition-colors"
               >
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{t('Download', 'تحميل')}</span>
@@ -359,9 +359,9 @@ export const CredentialsSection: React.FC = () => {
             <div className="space-y-3">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-start gap-2.5">
-                  <MapPin className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <MapPin className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h3 className="text-base font-bold text-[#001830]">
+                    <h3 className="text-base font-bold text-[#0E83A3]">
                       {t('National Address Proof (SPL)', 'إثبات العنوان الوطني المعتمد')}
                     </h3>
                     <p className="text-xs text-slate-500 tabular-nums mt-0.5">
@@ -378,7 +378,7 @@ export const CredentialsSection: React.FC = () => {
                       title: t('Saudi National Address Proof (ENAA4674)', 'إثبات العنوان الوطني — مؤسسة إنجاز المتفوقين'),
                     })
                   }
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#1D4E9E] border border-slate-300 bg-white rounded hover:border-[#1D4E9E] shrink-0 cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#0E83A3] border border-slate-300 bg-white rounded hover:border-[#0E83A3] shrink-0 cursor-pointer"
                 >
                   <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('View', 'عرض')}</span>
@@ -405,9 +405,9 @@ export const CredentialsSection: React.FC = () => {
             <div className="space-y-3">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-start gap-2.5">
-                  <Landmark className="w-5 h-5 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Landmark className="w-5 h-5 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h3 className="text-base font-bold text-[#001830]">
+                    <h3 className="text-base font-bold text-[#0E83A3]">
                       {t('Saudi National Bank (SNB) IBAN Letter', 'خطاب الآيبان — البنك الأهلي السعودي')}
                     </h3>
                     <p className="text-xs text-slate-500 tabular-nums mt-0.5">
@@ -424,7 +424,7 @@ export const CredentialsSection: React.FC = () => {
                       title: t('Saudi National Bank (SNB) Official IBAN Letter', 'خطاب الآيبان الرسمي — البنك الأهلي السعودي'),
                     })
                   }
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#1D4E9E] border border-slate-300 bg-white rounded hover:border-[#1D4E9E] shrink-0 cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#0E83A3] border border-slate-300 bg-white rounded hover:border-[#0E83A3] shrink-0 cursor-pointer"
                 >
                   <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t('View', 'عرض')}</span>
@@ -446,7 +446,7 @@ export const CredentialsSection: React.FC = () => {
 
         <div className="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-slate-600">
           <div className="flex items-center gap-2">
-            <Award className="w-4 h-4 text-[#1D4E9E]" aria-hidden="true" />
+            <Award className="w-4 h-4 text-[#0E83A3]" aria-hidden="true" />
             <span>
               {t(
                 'ISO 9001 · ISO 27001 · ISO 22301 · ISO 10002 Compliant Contracting Operations',
@@ -463,7 +463,7 @@ export const CredentialsSection: React.FC = () => {
       {/* Document Lightbox / PDF Modal */}
       {zoomDoc && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#001020]/85 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#084C60]/85 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           onClick={() => setZoomDoc(null)}
@@ -473,7 +473,7 @@ export const CredentialsSection: React.FC = () => {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
-              <h3 className="text-base font-bold text-[#001830]">{zoomDoc.title}</h3>
+              <h3 className="text-base font-bold text-[#0E83A3]">{zoomDoc.title}</h3>
               <button
                 type="button"
                 onClick={() => setZoomDoc(null)}
@@ -495,7 +495,7 @@ export const CredentialsSection: React.FC = () => {
                     href={zoomDoc.src}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#001830] rounded hover:bg-[#0A2A4D]"
+                    className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] rounded hover:bg-[#0A6882]"
                   >
                     <FileDown className="w-4 h-4" aria-hidden="true" />
                     <span>{t('Open / Download Original PDF', 'فتح / تحميل ملف PDF الأصلي')}</span>

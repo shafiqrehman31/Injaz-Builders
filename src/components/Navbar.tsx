@@ -44,9 +44,9 @@ export const Navbar: React.FC = () => {
   ].filter((s) => Boolean(s.href));
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white shadow-[0_1px_0_0_rgba(0,24,48,0.08)]">
+    <header className="sticky top-0 z-50 w-full bg-white shadow-[0_1px_0_0_rgba(14, 131, 163,0.08)]">
       {/* Top Bar: Language Switcher & Social Media Icons */}
-      <div className="bg-[#001020] text-white/90 border-b border-white/10">
+      <div className="bg-[#084C60] text-white/90 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-end gap-4 text-xs">
           <div className="flex items-center gap-3 sm:gap-4 shrink-0">
             {/* Social Media Icons */}
@@ -60,7 +60,7 @@ export const Navbar: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={item.label}
-                    className="w-7 h-7 flex items-center justify-center rounded text-white/80 hover:text-[#88B8F0] hover:bg-white/10 transition-colors"
+                    className="w-7 h-7 flex items-center justify-center rounded text-white/80 hover:text-[#9EE0F2] hover:bg-white/10 transition-colors"
                   >
                     <Icon className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
@@ -74,7 +74,7 @@ export const Navbar: React.FC = () => {
 
             {/* Language Switcher */}
             <div
-              className="flex items-center bg-[#001830] border border-white/15 rounded p-0.5"
+              className="flex items-center bg-[#0E83A3] border border-white/15 rounded p-0.5"
               role="group"
               aria-label={t('Language selector', 'تبديل اللغة')}
             >
@@ -83,7 +83,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setLang('en')}
                 className={`px-2 py-0.5 text-[11px] font-medium rounded-sm transition-colors whitespace-nowrap cursor-pointer ${
                   lang === 'en'
-                    ? 'bg-[#88B8F0] text-[#001020] font-bold'
+                    ? 'bg-[#9EE0F2] text-[#084C60] font-bold'
                     : 'text-white/80 hover:text-white'
                 }`}
               >
@@ -94,7 +94,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setLang('ar')}
                 className={`px-2 py-0.5 text-[11px] font-medium rounded-sm transition-colors whitespace-nowrap cursor-pointer ${
                   lang === 'ar'
-                    ? 'bg-[#88B8F0] text-[#001020] font-bold'
+                    ? 'bg-[#9EE0F2] text-[#084C60] font-bold'
                     : 'text-white/80 hover:text-white'
                 }`}
               >
@@ -111,7 +111,7 @@ export const Navbar: React.FC = () => {
         <Link
           to="/"
           onClick={() => setMobileOpen(false)}
-          className="flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-[#1D4E9E] rounded"
+          className="flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-[#0E83A3] rounded"
         >
           <img
             src="/images/logo-mark-dark.png"
@@ -119,7 +119,7 @@ export const Navbar: React.FC = () => {
             className="h-9 w-auto object-contain shrink-0"
             referrerPolicy="no-referrer"
           />
-          <span className="text-base sm:text-lg font-bold tracking-tight text-[#001830] whitespace-nowrap">
+          <span className="text-base sm:text-lg font-bold tracking-tight text-[#0E83A3] whitespace-nowrap">
             {t(settings.brandEn, settings.brandAr)}
           </span>
         </Link>
@@ -137,8 +137,8 @@ export const Navbar: React.FC = () => {
               className={({ isActive }) =>
                 `relative py-2 text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
                   isActive
-                    ? 'text-[#1D4E9E] font-semibold'
-                    : 'text-slate-700 hover:text-[#001830]'
+                    ? 'text-[#0E83A3] font-semibold'
+                    : 'text-slate-700 hover:text-[#0E83A3]'
                 }`
               }
             >
@@ -146,7 +146,7 @@ export const Navbar: React.FC = () => {
                 <>
                   <span>{t(item.en, item.ar)}</span>
                   <span
-                    className={`absolute inset-x-0 bottom-0 h-0.5 bg-[#1D4E9E] transition-transform duration-200 origin-center ${
+                    className={`absolute inset-x-0 bottom-0 h-0.5 bg-[#0E83A3] transition-transform duration-200 origin-center ${
                       isActive ? 'scale-x-100' : 'scale-x-0'
                     }`}
                     aria-hidden="true"
@@ -161,7 +161,7 @@ export const Navbar: React.FC = () => {
         <div className="flex items-center gap-2.5 shrink-0">
           <Link
             to="/contact"
-            className="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4E9E]"
+            className="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E83A3]"
           >
             {t('Request Quote', 'اطلب عرض سعر')}
           </Link>
@@ -171,7 +171,7 @@ export const Navbar: React.FC = () => {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={t('Toggle navigation menu', 'فتح أو إغلاق القائمة')}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-slate-200 text-[#001830] hover:bg-slate-50 transition-colors cursor-pointer"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-slate-200 text-[#0E83A3] hover:bg-slate-50 transition-colors cursor-pointer"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -194,8 +194,8 @@ export const Navbar: React.FC = () => {
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between min-h-[44px] px-4 py-2.5 rounded text-sm font-medium transition-colors ${
                     active
-                      ? 'bg-[#EBF0F7] text-[#1D4E9E] font-semibold'
-                      : 'text-slate-700 hover:bg-slate-50 hover:text-[#001830]'
+                      ? 'bg-[#E4F3F7] text-[#0E83A3] font-semibold'
+                      : 'text-slate-700 hover:bg-slate-50 hover:text-[#0E83A3]'
                   }`}
                 >
                   <span>{t(item.en, item.ar)}</span>
@@ -207,7 +207,7 @@ export const Navbar: React.FC = () => {
               <Link
                 to="/contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex-1 min-h-[44px] inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors"
+                className="flex-1 min-h-[44px] inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors"
               >
                 {t('Request Quote', 'اطلب عرض سعر')}
               </Link>
@@ -217,9 +217,9 @@ export const Navbar: React.FC = () => {
                   setLang(lang === 'en' ? 'ar' : 'en');
                   setMobileOpen(false);
                 }}
-                className="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-[#001830] border border-slate-200 rounded hover:bg-slate-50 cursor-pointer"
+                className="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-[#0E83A3] border border-slate-200 rounded hover:bg-slate-50 cursor-pointer"
               >
-                <Globe className="w-4 h-4 text-[#1D4E9E]" aria-hidden="true" />
+                <Globe className="w-4 h-4 text-[#0E83A3]" aria-hidden="true" />
                 <span>{lang === 'en' ? 'العربية' : 'English'}</span>
               </button>
             </div>

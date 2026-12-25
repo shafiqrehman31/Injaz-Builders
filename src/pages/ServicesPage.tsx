@@ -89,10 +89,10 @@ export const ServicesPage: React.FC = () => {
       <section className="py-14 lg:py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <p className="text-xs font-semibold text-[#1D4E9E] tracking-wide mb-2">
+            <p className="text-xs font-semibold text-[#0E83A3] tracking-wide mb-2">
               {t('Technical Divisions', 'الأقسام الفنية')}
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
               {t('Select a Division to Inspect Scope', 'اختر القسم لاستعراض نطاق العمل')}
             </h2>
           </div>
@@ -106,8 +106,8 @@ export const ServicesPage: React.FC = () => {
                 onClick={() => selectDivision(div.id)}
                 className={`px-4 py-2.5 text-xs sm:text-sm font-medium rounded-md border transition-colors whitespace-nowrap cursor-pointer ${
                   activeDivision.id === div.id
-                    ? 'bg-[#001830] text-white border-[#001830] font-semibold'
-                    : 'bg-[#F6F8FC] text-slate-700 border-slate-200 hover:border-[#1D4E9E] hover:text-[#001830]'
+                    ? 'bg-[#0E83A3] text-white border-[#0E83A3] font-semibold'
+                    : 'bg-[#F2F9FB] text-slate-700 border-slate-200 hover:border-[#0E83A3] hover:text-[#0E83A3]'
                 }`}
               >
                 {div.number}. {t(div.title.en, div.title.ar)}
@@ -120,14 +120,14 @@ export const ServicesPage: React.FC = () => {
             <div className="pt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-6 space-y-6">
                 <div>
-                  <span className="text-xs font-bold text-[#1D4E9E] tabular-nums">
+                  <span className="text-xs font-bold text-[#0E83A3] tabular-nums">
                     {t(`Division ${activeDivision.number}`, `القسم ${activeDivision.number}`)}
                   </span>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-[#001830] mt-1">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-[#0E83A3] mt-1">
                     {t(activeDivision.title.en, activeDivision.title.ar)}
                   </h3>
                   {activeDivision.standards && (
-                    <p className="text-xs font-medium text-[#1D4E9E] mt-2">
+                    <p className="text-xs font-medium text-[#0E83A3] mt-2">
                       {t(activeDivision.standards.en, activeDivision.standards.ar)}
                     </p>
                   )}
@@ -138,13 +138,13 @@ export const ServicesPage: React.FC = () => {
                 </p>
 
                 <div className="space-y-3">
-                  <h4 className="text-sm font-bold text-[#001830]">
+                  <h4 className="text-sm font-bold text-[#0E83A3]">
                     {t('Key Capabilities & Deliverables', 'المهام والمخرجات الرئيسية')}
                   </h4>
                   <ul className="space-y-2.5">
                     {t(activeDivision.highlights.en, activeDivision.highlights.ar).map((item, i) => (
                       <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
-                        <CheckCircle2 className="w-4 h-4 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                        <CheckCircle2 className="w-4 h-4 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -154,7 +154,7 @@ export const ServicesPage: React.FC = () => {
                 <div className="pt-2">
                   <Link
                     to="/contact"
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors"
                   >
                     <span>{t('Request Technical Quote for This Division', 'طلب عرض سعر لهذا القسم')}</span>
                     <Arrow className="w-4 h-4" aria-hidden="true" />
@@ -194,21 +194,21 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       {/* Field Fencing & Smart Security Hardware Showcase (All 11 Newly Attached Photos) */}
-      <section className="py-16 lg:py-20 bg-[#F6F8FC] border-b border-slate-200">
+      <section className="py-16 lg:py-20 bg-[#F2F9FB] border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-2 max-w-2xl">
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#1D4E9E]">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#0E83A3]">
                 <ShieldCheck className="w-4 h-4" aria-hidden="true" />
                 <span>{t('Latest Field Deployments & Approved Hardware', 'أحدث الأعمال الميدانية والأنظمة المعتمدة')}</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
                 {t('Perimeter Fencing & Smart Security Systems', 'السياج المحيطي وأنظمة المراقبة والدخول الذكية')}
               </h2>
             </div>
             <Link
               to="/gallery"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#1D4E9E] hover:text-[#001830] whitespace-nowrap"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0E83A3] hover:text-[#0E83A3] whitespace-nowrap"
             >
               <span>{t('Open Full Site Gallery', 'فتح معرض الصور الكامل')}</span>
               <Arrow className="w-4 h-4" aria-hidden="true" />
@@ -217,7 +217,7 @@ export const ServicesPage: React.FC = () => {
 
           {/* 3 Fencing Field Photos */}
           <div className="space-y-4">
-            <h3 className="text-base font-bold text-[#001830] border-b border-slate-200 pb-2">
+            <h3 className="text-base font-bold text-[#0E83A3] border-b border-slate-200 pb-2">
               {t('Field Perimeter Fencing Installations', 'مشاريع تركيب السياج الأمني والمحيطي')}
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -226,7 +226,7 @@ export const ServicesPage: React.FC = () => {
                   key={photo.id}
                   type="button"
                   onClick={() => setZoomPhoto(photo)}
-                  className="group text-start bg-white border border-slate-200 hover:border-[#1D4E9E] rounded-lg overflow-hidden transition-colors flex flex-col cursor-pointer"
+                  className="group text-start bg-white border border-slate-200 hover:border-[#0E83A3] rounded-lg overflow-hidden transition-colors flex flex-col cursor-pointer"
                 >
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                     <ResilientImage
@@ -235,13 +235,13 @@ export const ServicesPage: React.FC = () => {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#001830] flex items-center justify-center shadow">
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#0E83A3] flex items-center justify-center shadow">
                         <Maximize2 className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>
                   </div>
                   <div className="p-4 space-y-1">
-                    <h4 className="text-sm font-bold text-[#001830] group-hover:text-[#1D4E9E] transition-colors">
+                    <h4 className="text-sm font-bold text-[#0E83A3] group-hover:text-[#0E83A3] transition-colors">
                       {t(photo.title.en, photo.title.ar)}
                     </h4>
                     <p className="text-xs text-slate-600 line-clamp-2">
@@ -255,7 +255,7 @@ export const ServicesPage: React.FC = () => {
 
           {/* 8 Security / Access / Alarm Hardware Photos */}
           <div className="space-y-4">
-            <h3 className="text-base font-bold text-[#001830] border-b border-slate-200 pb-2">
+            <h3 className="text-base font-bold text-[#0E83A3] border-b border-slate-200 pb-2">
               {t('Hikvision, ZKTeco BioTime 9.5 & EZVIZ Security Hardware', 'منظومات Hikvision وZKTeco BioTime 9.5 وEZVIZ الأمنية')}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -264,7 +264,7 @@ export const ServicesPage: React.FC = () => {
                   key={photo.id}
                   type="button"
                   onClick={() => setZoomPhoto(photo)}
-                  className="group text-start bg-white border border-slate-200 hover:border-[#1D4E9E] rounded-lg overflow-hidden transition-colors flex flex-col cursor-pointer"
+                  className="group text-start bg-white border border-slate-200 hover:border-[#0E83A3] rounded-lg overflow-hidden transition-colors flex flex-col cursor-pointer"
                 >
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                     <ResilientImage
@@ -273,13 +273,13 @@ export const ServicesPage: React.FC = () => {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#001830] flex items-center justify-center shadow">
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#0E83A3] flex items-center justify-center shadow">
                         <Maximize2 className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>
                   </div>
                   <div className="p-4 space-y-1">
-                    <h4 className="text-sm font-bold text-[#001830] group-hover:text-[#1D4E9E] transition-colors line-clamp-2">
+                    <h4 className="text-sm font-bold text-[#0E83A3] group-hover:text-[#0E83A3] transition-colors line-clamp-2">
                       {t(photo.title.en, photo.title.ar)}
                     </h4>
                     <p className="text-xs text-slate-600 line-clamp-2">
@@ -298,17 +298,17 @@ export const ServicesPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div className="space-y-2 max-w-2xl">
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#1D4E9E]">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#0E83A3]">
                 <Layers className="w-4 h-4" aria-hidden="true" />
                 <span>{t('Company Profile · Page 10', 'الملف التعريفي · خدمات السقالات')}</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
                 {t('Certified Scaffolding Services', 'خدمات السقالات المعتمدة')}
               </h2>
             </div>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-[#001830] hover:bg-[#0A2A4D] rounded transition-colors self-start md:self-auto"
+              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-[#0E83A3] hover:bg-[#0A6882] rounded transition-colors self-start md:self-auto"
             >
               <span>{t('Request Scaffolding Crew', 'طلب فريق سقالات')}</span>
               <Arrow className="w-4 h-4" aria-hidden="true" />
@@ -318,12 +318,12 @@ export const ServicesPage: React.FC = () => {
             {SCAFFOLDING_HIGHLIGHTS.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-[#F6F8FC] border border-slate-200 rounded-lg p-6 space-y-2.5"
+                className="bg-[#F2F9FB] border border-slate-200 rounded-lg p-6 space-y-2.5"
               >
-                <span className="text-xs font-bold text-[#1D4E9E] tabular-nums">
+                <span className="text-xs font-bold text-[#0E83A3] tabular-nums">
                   0{idx + 1}
                 </span>
-                <h3 className="text-base font-bold text-[#001830]">
+                <h3 className="text-base font-bold text-[#0E83A3]">
                   {t(item.title.en, item.title.ar)}
                 </h3>
                 <p className="text-sm text-slate-600 leading-relaxed">
@@ -337,7 +337,7 @@ export const ServicesPage: React.FC = () => {
           <div className="mt-12 space-y-5">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
               <div>
-                <h3 className="text-lg font-bold text-[#001830]">
+                <h3 className="text-lg font-bold text-[#0E83A3]">
                   {t(
                     'Scaffolding, Facade & Wellhead Pit Field Gallery',
                     'معرض أعمال السقالات الميدانية وحفر الآبار الصناعية'
@@ -350,7 +350,7 @@ export const ServicesPage: React.FC = () => {
                   )}
                 </p>
               </div>
-              <span className="text-xs font-semibold text-[#1D4E9E] tabular-nums shrink-0">
+              <span className="text-xs font-semibold text-[#0E83A3] tabular-nums shrink-0">
                 {t(
                   `${ATTACHED_SCAFFOLDING_GALLERY_ITEMS.length} Field Photos`,
                   `${ATTACHED_SCAFFOLDING_GALLERY_ITEMS.length} صورة ميدانية`
@@ -364,7 +364,7 @@ export const ServicesPage: React.FC = () => {
                   key={photo.id}
                   type="button"
                   onClick={() => setZoomPhoto(photo)}
-                  className="group text-start bg-[#F6F8FC] hover:bg-white border border-slate-200 hover:border-[#1D4E9E] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer"
+                  className="group text-start bg-[#F2F9FB] hover:bg-white border border-slate-200 hover:border-[#0E83A3] rounded-lg overflow-hidden transition-all duration-200 flex flex-col cursor-pointer"
                 >
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                     <ResilientImage
@@ -373,13 +373,13 @@ export const ServicesPage: React.FC = () => {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#001830] flex items-center justify-center shadow">
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity w-9 h-9 rounded-full bg-white/95 text-[#0E83A3] flex items-center justify-center shadow">
                         <Maximize2 className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>
                   </div>
                   <div className="p-4 space-y-1">
-                    <h4 className="text-sm font-bold text-[#001830] group-hover:text-[#1D4E9E] transition-colors line-clamp-2">
+                    <h4 className="text-sm font-bold text-[#0E83A3] group-hover:text-[#0E83A3] transition-colors line-clamp-2">
                       {t(photo.title.en, photo.title.ar)}
                     </h4>
                     <p className="text-xs text-slate-600 line-clamp-2">
@@ -394,14 +394,14 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       {/* PDF Page 21: 9 Core Activities Deep Teal Strip */}
-      <section className="py-14 bg-[#001830] text-white border-b border-white/10">
+      <section className="py-14 bg-[#0A627A] text-white border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <p className="text-xs font-semibold text-[#99C4F5] mb-1.5">
+            <p className="text-xs font-semibold text-[#D6F4FC] mb-1.5">
               {t('Official Activity Scope', 'نطاق الأنشطة المعتمدة')}
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold">
-              <span className="text-[#99C4F5]">{t('OUR 9 CORE ', 'الأنشطة ')}</span>
+              <span className="text-[#D6F4FC]">{t('OUR 9 CORE ', 'الأنشطة ')}</span>
               <span className="text-white">{t('ACTIVITIES', 'التسعة الأساسية')}</span>
             </h2>
           </div>
@@ -411,7 +411,7 @@ export const ServicesPage: React.FC = () => {
                 key={act.num}
                 className="flex items-start gap-3 py-3 border-b border-white/15"
               >
-                <span className="text-xs font-bold text-[#99C4F5] tabular-nums mt-0.5 shrink-0">
+                <span className="text-xs font-bold text-[#D6F4FC] tabular-nums mt-0.5 shrink-0">
                   {act.num}
                 </span>
                 <span className="text-sm text-slate-100 leading-snug">
@@ -424,15 +424,15 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       {/* Complete 500+ Manpower Supply Directory */}
-      <section className="py-16 lg:py-20 bg-[#F6F8FC] border-b border-slate-200">
+      <section className="py-16 lg:py-20 bg-[#F2F9FB] border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#1D4E9E] mb-2">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#0E83A3] mb-2">
                 <Users className="w-4 h-4" aria-hidden="true" />
                 <span>{t('Aramco, SAP & TUV Approved Workforce', 'قوى عاملة معتمدة من أرامكو وSAP وTUV')}</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#001830]">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0E83A3]">
                 {t('500+ Skilled Manpower Supply Categories', 'توريد أكثر من 500 كادر مؤهل في 7 تخصصات')}
               </h2>
             </div>
@@ -442,7 +442,7 @@ export const ServicesPage: React.FC = () => {
                 type="button"
                 onClick={() => setActiveManpowerId('all')}
                 className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
-                  activeManpowerId === 'all' ? 'bg-white text-[#001830] shadow-sm font-semibold' : 'text-slate-600'
+                  activeManpowerId === 'all' ? 'bg-white text-[#0E83A3] shadow-sm font-semibold' : 'text-slate-600'
                 }`}
               >
                 {t('All 7 Categories', 'جميع التخصصات')}
@@ -454,8 +454,8 @@ export const ServicesPage: React.FC = () => {
                   onClick={() => setActiveManpowerId(cat.id)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
                     activeManpowerId === cat.id
-                      ? 'bg-white text-[#001830] shadow-sm font-semibold'
-                      : 'text-slate-600 hover:text-[#001830]'
+                      ? 'bg-white text-[#0E83A3] shadow-sm font-semibold'
+                      : 'text-slate-600 hover:text-[#0E83A3]'
                   }`}
                 >
                   {cat.number}
@@ -468,14 +468,14 @@ export const ServicesPage: React.FC = () => {
             {filteredManpower.map((cat) => (
               <div key={cat.id} className="bg-white border border-slate-200 rounded-lg p-6 space-y-3">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-                  <h3 className="text-base font-bold text-[#001830]">
+                  <h3 className="text-base font-bold text-[#0E83A3]">
                     {cat.number}. {t(cat.title.en, cat.title.ar)}
                   </h3>
                 </div>
                 <ul className="space-y-2 text-sm text-slate-600">
                   {t(cat.roles.en, cat.roles.ar).map((role, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <span className="text-[#1D4E9E] font-bold" aria-hidden="true">·</span>
+                      <span className="text-[#0E83A3] font-bold" aria-hidden="true">·</span>
                       <span>{role}</span>
                     </li>
                   ))}
@@ -489,10 +489,10 @@ export const ServicesPage: React.FC = () => {
       {/* Heavy Equipment Rental & Camp Catering */}
       <section className="py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div className="bg-[#F6F8FC] border border-slate-200 rounded-lg p-8 space-y-5">
+          <div className="bg-[#F2F9FB] border border-slate-200 rounded-lg p-8 space-y-5">
             <div className="flex items-center gap-3">
-              <Truck className="w-6 h-6 text-[#1D4E9E]" aria-hidden="true" />
-              <h2 className="text-xl font-bold text-[#001830]">
+              <Truck className="w-6 h-6 text-[#0E83A3]" aria-hidden="true" />
+              <h2 className="text-xl font-bold text-[#0E83A3]">
                 {t('Heavy Equipment & Utility Fleet Rental', 'تأجير المعدات الثقيلة ومركبات الخدمة')}
               </h2>
             </div>
@@ -505,17 +505,17 @@ export const ServicesPage: React.FC = () => {
             <ul className="space-y-2 text-sm text-slate-700 pt-2">
               {HEAVY_EQUIPMENT_FLEET.map((eq, i) => (
                 <li key={i} className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#1D4E9E] shrink-0 mt-0.5" aria-hidden="true" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0E83A3] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>{t(eq.en, eq.ar)}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="bg-[#001830] text-white rounded-lg p-8 flex flex-col justify-between space-y-6">
+          <div className="bg-[#0A627A] text-white rounded-lg p-8 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex items-center gap-3">
-                <Utensils className="w-6 h-6 text-[#99C4F5]" aria-hidden="true" />
+                <Utensils className="w-6 h-6 text-[#D6F4FC]" aria-hidden="true" />
                 <h2 className="text-xl font-bold text-white">
                   {t('Industrial & Workforce Catering Services', 'خدمات التموين والإعاشة للمشاريع')}
                 </h2>
@@ -536,7 +536,7 @@ export const ServicesPage: React.FC = () => {
             <div>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#001020] bg-[#99C4F5] hover:bg-[#B0D4FA] rounded transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#084C60] bg-[#D6F4FC] hover:bg-[#CBEFF9] rounded transition-colors"
               >
                 <span>{t('Inquire About Fleet or Catering', 'استفسر عن المعدات أو التموين')}</span>
                 <Arrow className="w-4 h-4" aria-hidden="true" />
@@ -549,17 +549,17 @@ export const ServicesPage: React.FC = () => {
       {/* Lightbox Modal for Hardware & Fencing Photos */}
       {zoomPhoto && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#001020]/90 backdrop-blur-sm p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#084C60]/90 backdrop-blur-sm p-4"
           role="dialog"
           aria-modal="true"
           onClick={() => setZoomPhoto(null)}
         >
           <div
-            className="relative max-w-4xl w-full bg-[#001830] border border-white/15 rounded-lg overflow-hidden shadow-2xl"
+            className="relative max-w-4xl w-full bg-[#0E83A3] border border-white/15 rounded-lg overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 text-white">
-              <span className="text-xs font-semibold text-[#99C4F5]">
+              <span className="text-xs font-semibold text-[#D6F4FC]">
                 {t(zoomPhoto.categoryLabel.en, zoomPhoto.categoryLabel.ar)}
               </span>
               <button
@@ -571,7 +571,7 @@ export const ServicesPage: React.FC = () => {
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="bg-[#001020] flex items-center justify-center p-2">
+            <div className="bg-[#084C60] flex items-center justify-center p-2">
               <ResilientImage
                 src={zoomPhoto.src}
                 alt={t(zoomPhoto.title.en, zoomPhoto.title.ar)}

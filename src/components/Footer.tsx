@@ -20,12 +20,12 @@ export const Footer: React.FC = () => {
   ].filter((s) => Boolean(s.href));
 
   return (
-    <footer className="bg-[#001020] text-white border-t border-white/10">
+    <footer className="bg-[#084C60] text-white border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Column 1: Official Stacked Logo & About */}
           <div className="lg:col-span-3 space-y-5">
-            <Link to="/" className="inline-block focus-visible:outline-2 focus-visible:outline-[#88B8F0] rounded">
+            <Link to="/" className="inline-block focus-visible:outline-2 focus-visible:outline-[#9EE0F2] rounded">
               <img
                 src="/images/logo-white.png"
                 alt={t('Injaz Builders Logo', 'شعار إنجاز للمقاولات')}
@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={s.name}
-                    className="w-9 h-9 rounded border border-white/15 flex items-center justify-center text-white/80 hover:text-[#001020] hover:bg-[#88B8F0] hover:border-[#88B8F0] transition-colors"
+                    className="w-9 h-9 rounded border border-white/15 flex items-center justify-center text-white/80 hover:text-[#084C60] hover:bg-[#9EE0F2] hover:border-[#9EE0F2] transition-colors"
                   >
                     <Icon className="w-4 h-4" aria-hidden="true" />
                   </a>
@@ -60,7 +60,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 2: Navigation Pages */}
           <div className="lg:col-span-2">
-            <h2 className="text-sm font-semibold text-[#88B8F0] tracking-wide mb-4">
+            <h2 className="text-sm font-semibold text-[#9EE0F2] tracking-wide mb-4">
               {t('Explore Pages', 'روابط الموقع')}
             </h2>
             <ul className="grid grid-cols-2 md:grid-cols-1 gap-2.5 text-sm">
@@ -68,7 +68,7 @@ export const Footer: React.FC = () => {
                 <li key={item.id || item.path}>
                   <Link
                     to={item.path}
-                    className="text-slate-300 hover:text-[#88B8F0] transition-colors inline-block"
+                    className="text-slate-300 hover:text-[#9EE0F2] transition-colors inline-block"
                   >
                     {t(item.en, item.ar)}
                   </Link>
@@ -79,7 +79,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Legal & Compliance Pages */}
           <div className="lg:col-span-2">
-            <h2 className="text-sm font-semibold text-[#88B8F0] tracking-wide mb-4">
+            <h2 className="text-sm font-semibold text-[#9EE0F2] tracking-wide mb-4">
               {t('Legal & Compliance', 'السياسات القانونية')}
             </h2>
             <ul className="space-y-2.5 text-sm">
@@ -87,7 +87,7 @@ export const Footer: React.FC = () => {
                 <li key={lp.id}>
                   <Link
                     to={`/legal/${lp.slug}`}
-                    className="text-slate-300 hover:text-[#88B8F0] transition-colors inline-block"
+                    className="text-slate-300 hover:text-[#9EE0F2] transition-colors inline-block"
                   >
                     {t(lp.titleEn, lp.titleAr)}
                   </Link>
@@ -98,7 +98,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Official Credentials & Profile Download */}
           <div className="lg:col-span-2">
-            <h2 className="text-sm font-semibold text-[#88B8F0] tracking-wide mb-4">
+            <h2 className="text-sm font-semibold text-[#9EE0F2] tracking-wide mb-4">
               {t('Credentials', 'الاعتمادات الرسمية')}
             </h2>
             <dl className="space-y-3 text-sm text-slate-300">
@@ -119,7 +119,7 @@ export const Footer: React.FC = () => {
               href={COMPANY_INFO.profilePdfPath}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-[#001020] bg-[#88B8F0] hover:bg-[#A3CBF7] rounded transition-colors"
+              className="mt-5 inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-[#084C60] bg-[#9EE0F2] hover:bg-[#BCEBF8] rounded transition-colors"
             >
               <FileDown className="w-4 h-4" aria-hidden="true" />
               <span>{t('Company Profile PDF', 'تحميل الملف التعريفي')}</span>
@@ -128,33 +128,33 @@ export const Footer: React.FC = () => {
 
           {/* Column 5: Head Office Contact */}
           <div className="lg:col-span-3">
-            <h2 className="text-sm font-semibold text-[#88B8F0] tracking-wide mb-4">
+            <h2 className="text-sm font-semibold text-[#9EE0F2] tracking-wide mb-4">
               {t('Head Office', 'المقر الرئيسي')}
             </h2>
             <ul className="space-y-3.5 text-sm text-slate-300">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#88B8F0] shrink-0 mt-0.5" aria-hidden="true" />
+                <MapPin className="w-4 h-4 text-[#9EE0F2] shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{t(settings.addressEn, settings.addressAr)}</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#88B8F0] shrink-0" aria-hidden="true" />
-                <a href={`tel:${phoneClean || COMPANY_INFO.phoneRaw}`} className="hover:text-[#88B8F0] tabular-nums" dir="ltr">
+                <Phone className="w-4 h-4 text-[#9EE0F2] shrink-0" aria-hidden="true" />
+                <a href={`tel:${phoneClean || COMPANY_INFO.phoneRaw}`} className="hover:text-[#9EE0F2] tabular-nums" dir="ltr">
                   {settings.phone}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#88B8F0] shrink-0" aria-hidden="true" />
-                <a href={`mailto:${settings.email}`} className="hover:text-[#88B8F0] break-all">
+                <Mail className="w-4 h-4 text-[#9EE0F2] shrink-0" aria-hidden="true" />
+                <a href={`mailto:${settings.email}`} className="hover:text-[#9EE0F2] break-all">
                   {settings.email}
                 </a>
               </li>
               <li className="flex items-center gap-2.5 text-xs text-slate-400">
-                <Share2 className="w-3.5 h-3.5 text-[#88B8F0] shrink-0" aria-hidden="true" />
+                <Share2 className="w-3.5 h-3.5 text-[#9EE0F2] shrink-0" aria-hidden="true" />
                 <a
                   href="https://www.injazbuilders.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#88B8F0]"
+                  className="hover:text-[#9EE0F2]"
                 >
                   www.injazbuilders.com
                 </a>

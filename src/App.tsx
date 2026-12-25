@@ -45,7 +45,7 @@ const PublicAppRoutes: React.FC = () => {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen flex flex-col bg-[#F6F8FC] text-[#001428]">
+      <div className="min-h-screen flex flex-col bg-[#F2F9FB] text-[#0A3642]">
         <Navbar />
         <main className="flex-1">
           <Routes>
